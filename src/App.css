@@ -1,1 +1,45 @@
-/* Intentionally left blank. App-specific styles will go here. */
+.app-root {
+  padding: 1.5rem;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+}
+
+.app-root h1 {
+  margin: 0 0 1rem;
+  font-size: 1.4rem;
+}
+
+.encounter-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.encounter-item {
+  padding: 0.5rem 0;
+  border-bottom: 1px solid #ddd;
+}
+
+.encounter-main,
+.encounter-meta {
+  display: flex;
+  gap: 0.5rem;
+  font-size: 0.9rem;
+}
+
+.encounter-main {
+  font-weight: 500;
+}
+
+.encounter-initials {
+  min-width: 3rem;
+}
+
+.encounter-date {
+  color: #555;
+}
+
+.encounter-type,
+.encounter-status {
+  color: #444;
+}
