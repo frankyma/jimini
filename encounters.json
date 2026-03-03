@@ -1,0 +1,517 @@
+{
+  "encounters": [
+    {
+      "id": "enc_123",
+      "patientId": "pat_045",
+      "patientInitials": "J.D.",
+      "encounterDate": "2024-11-20T14:30:00Z",
+      "encounterType": "therapy_session",
+      "duration": 50,
+      "status": "completed",
+      "notes": "Patient showed improvement in anxiety management and was receptive to cognitive restructuring techniques.",
+      "assessments": [{ "name": "GAD-7", "score": 8 }]
+    },
+    {
+      "id": "enc_001",
+      "patientId": "pat_001",
+      "patientInitials": "A.B.",
+      "encounterDate": "2024-09-02T09:00:00Z",
+      "encounterType": "intake_assessment",
+      "duration": 60,
+      "status": "completed",
+      "notes": "Initial intake focusing on history of depressive symptoms and current stressors.",
+      "assessments": [{ "name": "PHQ-9", "score": 14 }]
+    },
+    {
+      "id": "enc_002",
+      "patientId": "pat_002",
+      "patientInitials": "C.D.",
+      "encounterDate": "2024-09-03T13:30:00Z",
+      "encounterType": "therapy_session",
+      "duration": 50,
+      "status": "completed",
+      "notes": "Reviewed coping strategies for panic episodes and introduced breathing exercises."
+    },
+    {
+      "id": "enc_003",
+      "patientId": "pat_003",
+      "patientInitials": "E.F.",
+      "encounterDate": "2024-09-04T15:00:00Z",
+      "encounterType": "medication_review",
+      "duration": 30,
+      "status": "completed",
+      "notes": "Discussed side effects of current SSRI and adjusted dosage based on reported fatigue."
+    },
+    {
+      "id": "enc_004",
+      "patientId": "pat_004",
+      "patientInitials": "G.H.",
+      "encounterDate": "2024-09-05T10:15:00Z",
+      "encounterType": "follow_up",
+      "duration": 45,
+      "status": "completed",
+      "notes": "Patient reported moderate improvement in mood; homework on activity scheduling reviewed."
+    },
+    {
+      "id": "enc_005",
+      "patientId": "pat_005",
+      "patientInitials": "I.J.",
+      "encounterDate": "2024-09-06T11:45:00Z",
+      "encounterType": "therapy_session",
+      "duration": 55,
+      "status": "completed",
+      "notes": "Explored automatic thoughts related to work performance and practiced thought challenging."
+    },
+    {
+      "id": "enc_006",
+      "patientId": "pat_006",
+      "patientInitials": "K.L.",
+      "encounterDate": "2024-09-09T09:30:00Z",
+      "encounterType": "crisis_check_in",
+      "duration": 30,
+      "status": "completed",
+      "notes": "Brief check-in after recent crisis; no current suicidal intent reported."
+    },
+    {
+      "id": "enc_007",
+      "patientId": "pat_007",
+      "patientInitials": "M.N.",
+      "encounterDate": "2024-09-09T14:00:00Z",
+      "encounterType": "therapy_session",
+      "duration": 45,
+      "status": "completed",
+      "notes": "Introduced grounding techniques for dissociative symptoms."
+    },
+    {
+      "id": "enc_008",
+      "patientId": "pat_008",
+      "patientInitials": "O.P.",
+      "encounterDate": "2024-09-10T16:00:00Z",
+      "encounterType": "group_therapy",
+      "duration": 90,
+      "status": "completed",
+      "notes": "Patient participated in group discussion on emotion regulation skills."
+    },
+    {
+      "id": "enc_009",
+      "patientId": "pat_009",
+      "patientInitials": "Q.R.",
+      "encounterDate": "2024-09-11T08:45:00Z",
+      "encounterType": "intake_assessment",
+      "duration": 70,
+      "status": "completed",
+      "notes": "Comprehensive intake covering trauma history and current sleep difficulties.",
+      "assessments": [{ "name": "PCL-5", "score": 36 }]
+    },
+    {
+      "id": "enc_010",
+      "patientId": "pat_010",
+      "patientInitials": "S.T.",
+      "encounterDate": "2024-09-11T11:00:00Z",
+      "encounterType": "medication_review",
+      "duration": 25,
+      "status": "completed",
+      "notes": "Reviewed adherence to mood stabilizer; patient reports improved sleep."
+    },
+    {
+      "id": "enc_011",
+      "patientId": "pat_011",
+      "patientInitials": "U.V.",
+      "encounterDate": "2024-09-12T13:00:00Z",
+      "encounterType": "therapy_session",
+      "duration": 50,
+      "status": "completed",
+      "notes": "Focused on behavioral activation and scheduling pleasurable activities."
+    },
+    {
+      "id": "enc_012",
+      "patientId": "pat_012",
+      "patientInitials": "W.X.",
+      "encounterDate": "2024-09-13T15:15:00Z",
+      "encounterType": "follow_up",
+      "duration": 40,
+      "status": "completed",
+      "notes": "Follow-up on anxiety management plan; patient reports reduced avoidance behaviors."
+    },
+    {
+      "id": "enc_013",
+      "patientId": "pat_013",
+      "patientInitials": "Y.Z.",
+      "encounterDate": "2024-09-16T10:00:00Z",
+      "encounterType": "therapy_session",
+      "duration": 50,
+      "status": "completed",
+      "notes": "Processed recent interpersonal conflict and identified core beliefs."
+    },
+    {
+      "id": "enc_014",
+      "patientId": "pat_014",
+      "patientInitials": "A.C.",
+      "encounterDate": "2024-09-16T14:30:00Z",
+      "encounterType": "intake_assessment",
+      "duration": 65,
+      "status": "completed",
+      "notes": "Initial assessment focusing on obsessive thoughts and compulsive rituals."
+    },
+    {
+      "id": "enc_015",
+      "patientId": "pat_015",
+      "patientInitials": "B.D.",
+      "encounterDate": "2024-09-17T09:15:00Z",
+      "encounterType": "therapy_session",
+      "duration": 55,
+      "status": "completed",
+      "notes": "Introduced exposure and response prevention framework; patient agreed to first homework task."
+    },
+    {
+      "id": "enc_016",
+      "patientId": "pat_016",
+      "patientInitials": "C.E.",
+      "encounterDate": "2024-09-17T11:30:00Z",
+      "encounterType": "medication_review",
+      "duration": 30,
+      "status": "completed",
+      "notes": "Reviewed tolerance of new anxiolytic; no adverse effects reported so far."
+    },
+    {
+      "id": "enc_017",
+      "patientId": "pat_017",
+      "patientInitials": "D.F.",
+      "encounterDate": "2024-09-18T13:45:00Z",
+      "encounterType": "therapy_session",
+      "duration": 50,
+      "status": "completed",
+      "notes": "Practiced cognitive restructuring for self-critical thoughts about parenting."
+    },
+    {
+      "id": "enc_018",
+      "patientId": "pat_018",
+      "patientInitials": "E.G.",
+      "encounterDate": "2024-09-18T16:00:00Z",
+      "encounterType": "group_therapy",
+      "duration": 90,
+      "status": "completed",
+      "notes": "Group session on mindfulness skills; patient engaged in body scan exercise."
+    },
+    {
+      "id": "enc_019",
+      "patientId": "pat_019",
+      "patientInitials": "F.H.",
+      "encounterDate": "2024-09-19T09:00:00Z",
+      "encounterType": "follow_up",
+      "duration": 45,
+      "status": "completed",
+      "notes": "Reviewed safety plan; no recent self-harm behaviors reported."
+    },
+    {
+      "id": "enc_020",
+      "patientId": "pat_020",
+      "patientInitials": "G.I.",
+      "encounterDate": "2024-09-19T11:15:00Z",
+      "encounterType": "therapy_session",
+      "duration": 50,
+      "status": "completed",
+      "notes": "Explored grief reactions related to recent loss and identified support network."
+    },
+    {
+      "id": "enc_021",
+      "patientId": "pat_021",
+      "patientInitials": "H.J.",
+      "encounterDate": "2024-09-20T10:30:00Z",
+      "encounterType": "intake_assessment",
+      "duration": 60,
+      "status": "completed",
+      "notes": "Assessment focused on long-standing social anxiety and avoidance patterns."
+    },
+    {
+      "id": "enc_022",
+      "patientId": "pat_022",
+      "patientInitials": "I.K.",
+      "encounterDate": "2024-09-20T13:00:00Z",
+      "encounterType": "therapy_session",
+      "duration": 45,
+      "status": "completed",
+      "notes": "Role-played social situations to build confidence in initiating conversations."
+    },
+    {
+      "id": "enc_023",
+      "patientId": "pat_023",
+      "patientInitials": "J.L.",
+      "encounterDate": "2024-09-23T09:45:00Z",
+      "encounterType": "medication_review",
+      "duration": 20,
+      "status": "completed",
+      "notes": "Evaluated response to stimulant medication; patient reports improved focus at work."
+    },
+    {
+      "id": "enc_024",
+      "patientId": "pat_024",
+      "patientInitials": "K.M.",
+      "encounterDate": "2024-09-23T14:00:00Z",
+      "encounterType": "therapy_session",
+      "duration": 50,
+      "status": "completed",
+      "notes": "Introduced thought records for tracking anxiety-provoking situations."
+    },
+    {
+      "id": "enc_025",
+      "patientId": "pat_025",
+      "patientInitials": "L.N.",
+      "encounterDate": "2024-09-24T11:30:00Z",
+      "encounterType": "follow_up",
+      "duration": 40,
+      "status": "completed",
+      "notes": "Short check-in to review progress on sleep hygiene interventions."
+    },
+    {
+      "id": "enc_026",
+      "patientId": "pat_026",
+      "patientInitials": "M.O.",
+      "encounterDate": "2024-09-24T15:15:00Z",
+      "encounterType": "therapy_session",
+      "duration": 55,
+      "status": "completed",
+      "notes": "Explored family-of-origin dynamics and their impact on current relationships."
+    },
+    {
+      "id": "enc_027",
+      "patientId": "pat_027",
+      "patientInitials": "N.P.",
+      "encounterDate": "2024-09-25T09:00:00Z",
+      "encounterType": "intake_assessment",
+      "duration": 70,
+      "status": "completed",
+      "notes": "Initial assessment for suspected bipolar II disorder; obtained detailed mood history."
+    },
+    {
+      "id": "enc_028",
+      "patientId": "pat_028",
+      "patientInitials": "O.Q.",
+      "encounterDate": "2024-09-25T13:30:00Z",
+      "encounterType": "therapy_session",
+      "duration": 45,
+      "status": "completed",
+      "notes": "Worked on identifying early warning signs of mood shifts."
+    },
+    {
+      "id": "enc_029",
+      "patientId": "pat_029",
+      "patientInitials": "P.R.",
+      "encounterDate": "2024-09-26T10:00:00Z",
+      "encounterType": "group_therapy",
+      "duration": 90,
+      "status": "completed",
+      "notes": "Group focused on distress tolerance skills; patient participated in discussion."
+    },
+    {
+      "id": "enc_030",
+      "patientId": "pat_030",
+      "patientInitials": "Q.S.",
+      "encounterDate": "2024-09-26T15:00:00Z",
+      "encounterType": "therapy_session",
+      "duration": 50,
+      "status": "completed",
+      "notes": "Reviewed progress on exposure homework; patient completed agreed-upon tasks."
+    },
+    {
+      "id": "enc_031",
+      "patientId": "pat_031",
+      "patientInitials": "R.T.",
+      "encounterDate": "2024-09-27T09:30:00Z",
+      "encounterType": "follow_up",
+      "duration": 35,
+      "status": "completed",
+      "notes": "Patient reports reduced frequency of nightmares after imagery rehearsal practice."
+    },
+    {
+      "id": "enc_032",
+      "patientId": "pat_032",
+      "patientInitials": "S.U.",
+      "encounterDate": "2024-09-27T13:00:00Z",
+      "encounterType": "therapy_session",
+      "duration": 55,
+      "status": "completed",
+      "notes": "Discussed values clarification and set long-term goals aligned with those values."
+    },
+    {
+      "id": "enc_033",
+      "patientId": "pat_033",
+      "patientInitials": "T.V.",
+      "encounterDate": "2024-09-30T10:15:00Z",
+      "encounterType": "intake_assessment",
+      "duration": 60,
+      "status": "completed",
+      "notes": "Intake focused on chronic pain and its relationship to mood and functioning."
+    },
+    {
+      "id": "enc_034",
+      "patientId": "pat_034",
+      "patientInitials": "U.W.",
+      "encounterDate": "2024-09-30T14:00:00Z",
+      "encounterType": "therapy_session",
+      "duration": 45,
+      "status": "completed",
+      "notes": "Introduced acceptance-based strategies for coping with persistent pain."
+    },
+    {
+      "id": "enc_035",
+      "patientId": "pat_035",
+      "patientInitials": "V.X.",
+      "encounterDate": "2024-10-01T09:00:00Z",
+      "encounterType": "medication_review",
+      "duration": 25,
+      "status": "completed",
+      "notes": "Reviewed blood pressure and lab results related to current medication regimen."
+    },
+    {
+      "id": "enc_036",
+      "patientId": "pat_036",
+      "patientInitials": "W.Y.",
+      "encounterDate": "2024-10-01T11:30:00Z",
+      "encounterType": "therapy_session",
+      "duration": 50,
+      "status": "completed",
+      "notes": "Worked on identifying cognitive distortions related to body image."
+    },
+    {
+      "id": "enc_037",
+      "patientId": "pat_037",
+      "patientInitials": "X.Z.",
+      "encounterDate": "2024-10-02T13:00:00Z",
+      "encounterType": "follow_up",
+      "duration": 40,
+      "status": "completed",
+      "notes": "Check-in regarding adherence to meal plan; patient reports occasional restriction."
+    },
+    {
+      "id": "enc_038",
+      "patientId": "pat_038",
+      "patientInitials": "A.D.",
+      "encounterDate": "2024-10-02T15:15:00Z",
+      "encounterType": "therapy_session",
+      "duration": 55,
+      "status": "completed",
+      "notes": "Explored triggers for binge episodes and developed alternative coping strategies."
+    },
+    {
+      "id": "enc_039",
+      "patientId": "pat_039",
+      "patientInitials": "B.E.",
+      "encounterDate": "2024-10-03T10:30:00Z",
+      "encounterType": "group_therapy",
+      "duration": 90,
+      "status": "completed",
+      "notes": "Group session on interpersonal effectiveness; patient practiced assertive communication."
+    },
+    {
+      "id": "enc_040",
+      "patientId": "pat_040",
+      "patientInitials": "C.F.",
+      "encounterDate": "2024-10-03T14:30:00Z",
+      "encounterType": "therapy_session",
+      "duration": 50,
+      "status": "completed",
+      "notes": "Reviewed progress on reducing alcohol use and identified high-risk situations."
+    },
+    {
+      "id": "enc_041",
+      "patientId": "pat_041",
+      "patientInitials": "D.G.",
+      "encounterDate": "2024-10-04T09:00:00Z",
+      "encounterType": "intake_assessment",
+      "duration": 65,
+      "status": "completed",
+      "notes": "Initial assessment focused on compulsive gambling behavior and financial impact."
+    },
+    {
+      "id": "enc_042",
+      "patientId": "pat_042",
+      "patientInitials": "E.H.",
+      "encounterDate": "2024-10-04T11:15:00Z",
+      "encounterType": "therapy_session",
+      "duration": 45,
+      "status": "completed",
+      "notes": "Developed a behavior plan to limit access to gambling triggers."
+    },
+    {
+      "id": "enc_043",
+      "patientId": "pat_043",
+      "patientInitials": "F.I.",
+      "encounterDate": "2024-10-07T10:00:00Z",
+      "encounterType": "follow_up",
+      "duration": 40,
+      "status": "completed",
+      "notes": "Patient reports two weeks abstinent from gambling; reinforced progress."
+    },
+    {
+      "id": "enc_044",
+      "patientId": "pat_044",
+      "patientInitials": "G.J.",
+      "encounterDate": "2024-10-07T13:30:00Z",
+      "encounterType": "therapy_session",
+      "duration": 55,
+      "status": "completed",
+      "notes": "Explored guilt and shame related to financial consequences."
+    },
+    {
+      "id": "enc_045",
+      "patientId": "pat_046",
+      "patientInitials": "H.K.",
+      "encounterDate": "2024-10-08T09:15:00Z",
+      "encounterType": "therapy_session",
+      "duration": 50,
+      "status": "completed",
+      "notes": "Worked on identifying values around parenting and aligning behaviors with those values."
+    },
+    {
+      "id": "enc_046",
+      "patientId": "pat_047",
+      "patientInitials": "I.L.",
+      "encounterDate": "2024-10-08T11:30:00Z",
+      "encounterType": "medication_review",
+      "duration": 30,
+      "status": "completed",
+      "notes": "Assessed side effects of new antipsychotic; mild weight gain discussed."
+    },
+    {
+      "id": "enc_047",
+      "patientId": "pat_048",
+      "patientInitials": "J.M.",
+      "encounterDate": "2024-10-09T13:00:00Z",
+      "encounterType": "therapy_session",
+      "duration": 45,
+      "status": "completed",
+      "notes": "Introduced reality-testing exercises for paranoid thoughts."
+    },
+    {
+      "id": "enc_048",
+      "patientId": "pat_049",
+      "patientInitials": "K.N.",
+      "encounterDate": "2024-10-09T15:15:00Z",
+      "encounterType": "follow_up",
+      "duration": 35,
+      "status": "completed",
+      "notes": "Patient reports fewer distressing voices; coping strategies reviewed."
+    },
+    {
+      "id": "enc_049",
+      "patientId": "pat_050",
+      "patientInitials": "L.O.",
+      "encounterDate": "2024-10-10T09:00:00Z",
+      "encounterType": "crisis_check_in",
+      "duration": 30,
+      "status": "completed",
+      "notes": "Urgent visit after increase in suicidal ideation; safety plan updated."
+    },
+    {
+      "id": "enc_050",
+      "patientId": "pat_051",
+      "patientInitials": "M.P.",
+      "encounterDate": "2024-10-10T11:00:00Z",
+      "encounterType": "therapy_session",
+      "duration": 50,
+      "status": "completed",
+      "notes": "Explored protective factors and reasons for living in depth."
+    }
+  ]
+}
