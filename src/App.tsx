@@ -43,6 +43,15 @@ function App() {
     return <div className="app-root">Loading encounters…</div>;
   }
 
+  if (encounters.length === 0) {
+    return (
+      <div className="app-root">
+        <h1>Patient Encounters</h1>
+        <p className="encounter-empty">No encounters found.</p>
+      </div>
+    );
+  }
+
   return (
     <div className="app-root">
       <h1>Patient Encounters</h1>
