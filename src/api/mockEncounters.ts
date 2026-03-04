@@ -51,6 +51,10 @@ export async function mockGetEncounters(
   // Artificial network latency
   await new Promise((resolve) => setTimeout(resolve, 500))
 
+  if (Math.random() < 1 / 3) {
+    throw new Error("Failed to load encounters. Please try again.")
+  }
+
   const total = allEncounters.length
   const start = (page - 1) * pageSize
   const end = start + pageSize

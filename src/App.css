@@ -20,6 +20,13 @@
   font-size: 0.95rem;
 }
 
+.encounter-error {
+  margin: 0 0 1rem;
+  padding: 1rem 0;
+  color: #c00;
+  font-size: 0.95rem;
+}
+
 .encounter-list {
   list-style: none;
   padding: 0;

@@ -24,7 +24,7 @@ const fetchPage = async (key: string): Promise<EncountersResponse> => {
 };
 
 function App() {
-  const { data, error, setSize, isValidating } =
+  const { data, error, setSize, isValidating, mutate } =
     useSWRInfinite<EncountersResponse>(getKey, fetchPage);
 
   const encounters = data?.flatMap((page) => page.encounters) ?? [];
@@ -35,8 +35,23 @@ function App() {
 
   const loadMore = () => setSize((prev) => prev + 1);
 
-  if (error) {
-    return <div className="app-root">Failed to load encounters.</div>;
+  const isInitialError = error && encounters.length === 0;
+
+  if (isInitialError) {
+    return (
+      <div className="app-root">
+        <h1>Patient Encounters</h1>
+        <p className="encounter-error">{error.message}</p>
+        <button
+          type="button"
+          className="load-more-btn"
+          onClick={() => mutate()}
+          disabled={isValidating}
+        >
+          {isValidating ? "Retrying…" : "Retry"}
+        </button>
+      </div>
+    );
   }
 
   if (isLoadingInitial) {
@@ -75,7 +90,19 @@ function App() {
         ))}
       </ul>
       <div className="encounter-loader">
-        {isReachingEnd ? (
+        {error ? (
+          <>
+            <p className="encounter-error">{error.message}</p>
+            <button
+              type="button"
+              className="load-more-btn"
+              onClick={() => mutate()}
+              disabled={isValidating}
+            >
+              {isValidating ? "Retrying…" : "Retry"}
+            </button>
+          </>
+        ) : isReachingEnd ? (
           <span className="encounter-loader-message">No more encounters.</span>
         ) : (
           <button
