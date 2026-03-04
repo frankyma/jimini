@@ -1,6 +1,10 @@
 .app-root {
   padding: 1.5rem;
-  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
     sans-serif;
 }
 
@@ -42,4 +46,34 @@
 .encounter-type,
 .encounter-status {
   color: #444;
+}
+
+.encounter-loader {
+  padding: 0.75rem 0;
+  font-size: 0.85rem;
+  color: #666;
+}
+
+.encounter-loader-message {
+  color: #666;
+}
+
+.load-more-btn {
+  padding: 0.5rem 1rem;
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: #333;
+  background: #f0f0f0;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.load-more-btn:hover:not(:disabled) {
+  background: #e5e5e5;
+}
+
+.load-more-btn:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
 }

@@ -1,21 +1,45 @@
-import useSWR from "swr";
+import useSWRInfinite from "swr/infinite";
 import "./App.css";
 import {
   mockGetEncounters,
   type EncountersResponse,
 } from "./api/mockEncounters";
 
-const fetchEncounters = async (): Promise<EncountersResponse> =>
-  mockGetEncounters(1, 20);
+const PAGE_SIZE = 20;
+
+const getKey = (
+  pageIndex: number,
+  previousPageData: EncountersResponse | null
+) => {
+  if (previousPageData && !previousPageData.pagination.hasMore) return null;
+  const page = pageIndex + 1;
+  return `/api/encounters?page=${page}`;
+};
+
+const fetchPage = async (key: string): Promise<EncountersResponse> => {
+  const query = key.split("?")[1] ?? "";
+  const params = new URLSearchParams(query);
+  const page = Number(params.get("page") ?? "1");
+  return mockGetEncounters(page, PAGE_SIZE);
+};
 
 function App() {
-  const { data, error, isLoading } = useSWR("/api/encounters", fetchEncounters);
+  const { data, error, setSize, isValidating } =
+    useSWRInfinite<EncountersResponse>(getKey, fetchPage);
+
+  const encounters = data?.flatMap((page) => page.encounters) ?? [];
+
+  const isLoadingInitial = !data && !error;
+  const lastPage = data?.[data.length - 1];
+  const isReachingEnd = !!lastPage && !lastPage.pagination.hasMore;
+
+  const loadMore = () => setSize((prev) => prev + 1);
 
   if (error) {
     return <div className="app-root">Failed to load encounters.</div>;
   }
 
-  if (isLoading || !data) {
+  if (isLoadingInitial) {
     return <div className="app-root">Loading encounters…</div>;
   }
 
@@ -23,7 +47,7 @@ function App() {
     <div className="app-root">
       <h1>Patient Encounters</h1>
       <ul className="encounter-list">
-        {data.encounters.map((encounter) => (
+        {encounters.map((encounter) => (
           <li key={encounter.id} className="encounter-item">
             <div className="encounter-main">
               <span className="encounter-initials">
@@ -40,6 +64,20 @@ function App() {
           </li>
         ))}
       </ul>
+      <div className="encounter-loader">
+        {isReachingEnd ? (
+          <span className="encounter-loader-message">No more encounters.</span>
+        ) : (
+          <button
+            type="button"
+            className="load-more-btn"
+            onClick={loadMore}
+            disabled={isValidating}
+          >
+            {isValidating ? "Loading…" : "Load more"}
+          </button>
+        )}
+      </div>
     </div>
   );
 }
