@@ -1,31 +1,15 @@
 import useSWRInfinite from "swr/infinite";
 import "./App.css";
+import type { EncountersResponse } from "./api/mockEncounters";
 import {
-  mockGetEncounters,
-  type EncountersResponse,
-} from "./api/mockEncounters";
-
-const PAGE_SIZE = 20;
-
-const getKey = (
-  pageIndex: number,
-  previousPageData: EncountersResponse | null
-) => {
-  if (previousPageData && !previousPageData.pagination.hasMore) return null;
-  const page = pageIndex + 1;
-  return `/api/encounters?page=${page}`;
-};
-
-const fetchPage = async (key: string): Promise<EncountersResponse> => {
-  const query = key.split("?")[1] ?? "";
-  const params = new URLSearchParams(query);
-  const page = Number(params.get("page") ?? "1");
-  return mockGetEncounters(page, PAGE_SIZE);
-};
+  fetchPage,
+  getKey,
+  swrOptions,
+} from "./utils/encountersSwr";
 
 function App() {
   const { data, error, setSize, isValidating, mutate } =
-    useSWRInfinite<EncountersResponse>(getKey, fetchPage);
+    useSWRInfinite<EncountersResponse>(getKey, fetchPage, swrOptions);
 
   const encounters = data?.flatMap((page) => page.encounters) ?? [];
 
