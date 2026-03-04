@@ -1,0 +1,12 @@
+---
+description: Match project formatting so edits align with format-on-save
+alwaysApply: true
+---
+
+# Formatting
+
+- Use **double quotes** for strings.
+- Use semicolons.
+- Use 2-space indentation.
+- Use trailing commas where valid (ES5 style).
+- Follow the project’s `.prettierrc` so suggested code is not changed by format-on-save.
