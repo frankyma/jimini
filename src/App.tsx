@@ -47,9 +47,10 @@ function App() {
     <div className="app-root">
       <h1>Patient Encounters</h1>
       <ul className="encounter-list">
-        {encounters.map((encounter) => (
+        {encounters.map((encounter, index) => (
           <li key={encounter.id} className="encounter-item">
             <div className="encounter-main">
+              <span className="encounter-number">{index + 1}.</span>
               <span className="encounter-initials">
                 {encounter.patientInitials}
               </span>

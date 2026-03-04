@@ -502,16 +502,6 @@
       "duration": 30,
       "status": "completed",
       "notes": "Urgent visit after increase in suicidal ideation; safety plan updated."
-    },
-    {
-      "id": "enc_050",
-      "patientId": "pat_051",
-      "patientInitials": "M.P.",
-      "encounterDate": "2024-10-10T11:00:00Z",
-      "encounterType": "therapy_session",
-      "duration": 50,
-      "status": "completed",
-      "notes": "Explored protective factors and reasons for living in depth."
     }
   ]
 }
