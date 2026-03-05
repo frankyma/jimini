@@ -12,9 +12,7 @@ export const getKey = (
   return `/api/encounters?page=${page}`;
 };
 
-export const fetchPage = async (
-  key: string
-): Promise<EncountersResponse> => {
+export const fetchPage = async (key: string): Promise<EncountersResponse> => {
   const query = key.split("?")[1] ?? "";
   const params = new URLSearchParams(query);
   const page = Number(params.get("page") ?? "1");
@@ -24,4 +22,6 @@ export const fetchPage = async (
 export const swrOptions = {
   revalidateOnFocus: false,
   revalidateOnReconnect: false,
+  shouldRetryOnError: false,
+  revalidateFirstPage: false,
 };

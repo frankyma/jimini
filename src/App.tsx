@@ -23,7 +23,7 @@ function formatEncounterType(type: string): string {
 function App() {
   const [selectedEncounterId, setSelectedEncounterId] = useState<string>("");
 
-  const { data, error, setSize, isValidating, mutate } =
+  const { data, error, setSize, size, isValidating, mutate } =
     useSWRInfinite<EncountersResponse>(getKey, fetchPage, swrOptions);
 
   const encounters = data?.flatMap((page) => page.encounters) ?? [];
@@ -33,6 +33,17 @@ function App() {
   const isReachingEnd = !!lastPage && !lastPage.pagination.hasMore;
 
   const loadMore = () => setSize((prev) => prev + 1);
+
+  const handleRetry = () => {
+    if (data && data.length > 0) {
+      mutate(data, {
+        revalidate: (_pageData, key) =>
+          key === `/api/encounters?page=${size}`,
+      });
+    } else {
+      mutate();
+    }
+  };
 
   const handleRowClick = (id: string) => setSelectedEncounterId(id);
 
@@ -49,7 +60,7 @@ function App() {
         </Typography>
         <Button
           variant="contained"
-          onClick={() => mutate()}
+          onClick={handleRetry}
           disabled={isValidating}
           startIcon={
             isValidating ? <CircularProgress size={16} color="inherit" /> : null
@@ -134,7 +145,7 @@ function App() {
             </Typography>
             <Button
               variant="contained"
-              onClick={() => mutate()}
+              onClick={handleRetry}
               disabled={isValidating}
               startIcon={
                 isValidating ? (
