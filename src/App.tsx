@@ -1,3 +1,4 @@
+import { useState } from "react";
 import useSWRInfinite from "swr/infinite";
 import Box from "@mui/material/Box";
 import Button from "@mui/material/Button";
@@ -10,6 +11,7 @@ import TableContainer from "@mui/material/TableContainer";
 import TableHead from "@mui/material/TableHead";
 import TableRow from "@mui/material/TableRow";
 import Typography from "@mui/material/Typography";
+import { EncounterDetailModal } from "./components/EncounterDetailModal";
 import "./App.css";
 import type { EncountersResponse } from "./api/mockEncounters";
 import { fetchPage, getKey, swrOptions } from "./utils/encountersSwr";
@@ -19,6 +21,10 @@ function formatEncounterType(type: string): string {
 }
 
 function App() {
+  const [selectedEncounterId, setSelectedEncounterId] = useState<string | null>(
+    null
+  );
+
   const { data, error, setSize, isValidating, mutate } =
     useSWRInfinite<EncountersResponse>(getKey, fetchPage, swrOptions);
 
@@ -29,6 +35,8 @@ function App() {
   const isReachingEnd = !!lastPage && !lastPage.pagination.hasMore;
 
   const loadMore = () => setSize((prev) => prev + 1);
+
+  const handleRowClick = (id: string) => setSelectedEncounterId(id);
 
   const isInitialError = error && encounters.length === 0;
 
@@ -80,6 +88,10 @@ function App() {
 
   return (
     <Box className="app-root" sx={{ p: 3 }}>
+      <EncounterDetailModal
+        encounterId={selectedEncounterId}
+        onClose={() => setSelectedEncounterId(null)}
+      />
       <Typography variant="h5" component="h1" sx={{ mb: 2 }}>
         Patient Encounters
       </Typography>
@@ -96,7 +108,12 @@ function App() {
           </TableHead>
           <TableBody>
             {encounters.map((encounter, index) => (
-              <TableRow key={encounter.id} hover>
+              <TableRow
+                key={encounter.id}
+                hover
+                onClick={() => handleRowClick(encounter.id)}
+                sx={{ cursor: "pointer" }}
+              >
                 <TableCell>{index + 1}</TableCell>
                 <TableCell>{encounter.patientInitials}</TableCell>
                 <TableCell>
