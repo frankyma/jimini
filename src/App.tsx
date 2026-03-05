@@ -1,5 +1,7 @@
 import useSWRInfinite from "swr/infinite";
 import Box from "@mui/material/Box";
+import Button from "@mui/material/Button";
+import CircularProgress from "@mui/material/CircularProgress";
 import Paper from "@mui/material/Paper";
 import Table from "@mui/material/Table";
 import TableBody from "@mui/material/TableBody";
@@ -7,13 +9,10 @@ import TableCell from "@mui/material/TableCell";
 import TableContainer from "@mui/material/TableContainer";
 import TableHead from "@mui/material/TableHead";
 import TableRow from "@mui/material/TableRow";
+import Typography from "@mui/material/Typography";
 import "./App.css";
 import type { EncountersResponse } from "./api/mockEncounters";
-import {
-  fetchPage,
-  getKey,
-  swrOptions,
-} from "./utils/encountersSwr";
+import { fetchPage, getKey, swrOptions } from "./utils/encountersSwr";
 
 function formatEncounterType(type: string): string {
   return type.replace(/_/g, " ");
@@ -35,37 +34,55 @@ function App() {
 
   if (isInitialError) {
     return (
-      <div className="app-root">
-        <h1>Patient Encounters</h1>
-        <p className="encounter-error">{error.message}</p>
-        <button
-          type="button"
-          className="load-more-btn"
+      <Box className="app-root" sx={{ p: 3 }}>
+        <Typography variant="h5" component="h1" sx={{ mb: 2 }}>
+          Patient Encounters
+        </Typography>
+        <Typography color="error" sx={{ mb: 2 }}>
+          {error.message}
+        </Typography>
+        <Button
+          variant="contained"
           onClick={() => mutate()}
           disabled={isValidating}
+          startIcon={
+            isValidating ? <CircularProgress size={16} color="inherit" /> : null
+          }
         >
           {isValidating ? "Retrying…" : "Retry"}
-        </button>
-      </div>
+        </Button>
+      </Box>
     );
   }
 
   if (isLoadingInitial) {
-    return <div className="app-root">Loading encounters…</div>;
+    return (
+      <Box
+        className="app-root"
+        sx={{ p: 3, display: "flex", alignItems: "center", gap: 2 }}
+      >
+        <CircularProgress size={24} />
+        <Typography>Loading encounters…</Typography>
+      </Box>
+    );
   }
 
   if (encounters.length === 0) {
     return (
-      <div className="app-root">
-        <h1>Patient Encounters</h1>
-        <p className="encounter-empty">No encounters found.</p>
-      </div>
+      <Box className="app-root" sx={{ p: 3 }}>
+        <Typography variant="h5" component="h1" sx={{ mb: 2 }}>
+          Patient Encounters
+        </Typography>
+        <Typography color="text.secondary">No encounters found.</Typography>
+      </Box>
     );
   }
 
   return (
-    <div className="app-root">
-      <h1>Patient Encounters</h1>
+    <Box className="app-root" sx={{ p: 3 }}>
+      <Typography variant="h5" component="h1" sx={{ mb: 2 }}>
+        Patient Encounters
+      </Typography>
       <TableContainer component={Paper} sx={{ mb: 2 }}>
         <Table size="small" aria-label="Patient encounters">
           <TableHead>
@@ -94,33 +111,43 @@ function App() {
           </TableBody>
         </Table>
       </TableContainer>
-      <Box component="div" className="encounter-loader">
+      <Box sx={{ pt: 2 }}>
         {error ? (
           <>
-            <p className="encounter-error">{error.message}</p>
-            <button
-              type="button"
-              className="load-more-btn"
+            <Typography color="error" sx={{ mb: 1 }}>
+              {error.message}
+            </Typography>
+            <Button
+              variant="contained"
               onClick={() => mutate()}
               disabled={isValidating}
+              startIcon={
+                isValidating ? (
+                  <CircularProgress size={16} color="inherit" />
+                ) : null
+              }
             >
               {isValidating ? "Retrying…" : "Retry"}
-            </button>
+            </Button>
           </>
         ) : isReachingEnd ? (
-          <span className="encounter-loader-message">No more encounters.</span>
+          <Typography color="text.secondary">No more encounters.</Typography>
         ) : (
-          <button
-            type="button"
-            className="load-more-btn"
+          <Button
+            variant="contained"
             onClick={loadMore}
             disabled={isValidating}
+            startIcon={
+              isValidating ? (
+                <CircularProgress size={16} color="inherit" />
+              ) : null
+            }
           >
             {isValidating ? "Loading…" : "Load more"}
-          </button>
+          </Button>
         )}
       </Box>
-    </div>
+    </Box>
   );
 }
 
