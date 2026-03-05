@@ -13,7 +13,7 @@ const fetchEncounterById = (key: string): Promise<Encounter> => {
 };
 
 type EncounterDetailModalProps = {
-  encounterId: string | null;
+  encounterId: string;
   onClose: () => void;
 };
 
@@ -21,16 +21,24 @@ export function EncounterDetailModal({
   encounterId,
   onClose,
 }: EncounterDetailModalProps) {
-  const open = encounterId !== null;
+  const open = !!encounterId;
   const key = open ? `/api/encounters/${encounterId}` : null;
-  const { data: encounter, error, isLoading, mutate } = useSWR<Encounter>(
-    key,
-    fetchEncounterById,
-    { revalidateOnFocus: false, revalidateOnReconnect: false }
-  );
+  const {
+    data: encounter,
+    error,
+    isLoading,
+    mutate,
+  } = useSWR<Encounter>(key, fetchEncounterById, {
+    revalidateOnFocus: false,
+    revalidateOnReconnect: false,
+  });
 
   return (
-    <Modal open={open} onClose={onClose} aria-labelledby="encounter-detail-title">
+    <Modal
+      open={open}
+      onClose={onClose}
+      aria-labelledby="encounter-detail-title"
+    >
       <Box
         sx={{
           position: "absolute",
@@ -48,7 +56,12 @@ export function EncounterDetailModal({
           overflow: "hidden",
         }}
       >
-        <Typography id="encounter-detail-title" variant="h6" component="h2" sx={{ mb: 2 }}>
+        <Typography
+          id="encounter-detail-title"
+          variant="h6"
+          component="h2"
+          sx={{ mb: 2 }}
+        >
           Encounter details
         </Typography>
         <Box sx={{ flex: 1, overflow: "auto", mb: 2 }}>

@@ -21,9 +21,7 @@ function formatEncounterType(type: string): string {
 }
 
 function App() {
-  const [selectedEncounterId, setSelectedEncounterId] = useState<string | null>(
-    null
-  );
+  const [selectedEncounterId, setSelectedEncounterId] = useState<string>("");
 
   const { data, error, setSize, isValidating, mutate } =
     useSWRInfinite<EncountersResponse>(getKey, fetchPage, swrOptions);
@@ -90,7 +88,7 @@ function App() {
     <Box className="app-root" sx={{ p: 3 }}>
       <EncounterDetailModal
         encounterId={selectedEncounterId}
-        onClose={() => setSelectedEncounterId(null)}
+        onClose={() => setSelectedEncounterId("")}
       />
       <Typography variant="h5" component="h1" sx={{ mb: 2 }}>
         Patient Encounters
