@@ -59,6 +59,7 @@ export function EncounterDetailModal({
   } = useSWR<Encounter>(key, fetchEncounterById, {
     revalidateOnFocus: false,
     revalidateOnReconnect: false,
+    shouldRetryOnError: false,
   });
 
   return (
