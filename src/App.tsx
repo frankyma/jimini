@@ -1,4 +1,12 @@
 import useSWRInfinite from "swr/infinite";
+import Box from "@mui/material/Box";
+import Paper from "@mui/material/Paper";
+import Table from "@mui/material/Table";
+import TableBody from "@mui/material/TableBody";
+import TableCell from "@mui/material/TableCell";
+import TableContainer from "@mui/material/TableContainer";
+import TableHead from "@mui/material/TableHead";
+import TableRow from "@mui/material/TableRow";
 import "./App.css";
 import type { EncountersResponse } from "./api/mockEncounters";
 import {
@@ -6,6 +14,10 @@ import {
   getKey,
   swrOptions,
 } from "./utils/encountersSwr";
+
+function formatEncounterType(type: string): string {
+  return type.replace(/_/g, " ");
+}
 
 function App() {
   const { data, error, setSize, isValidating, mutate } =
@@ -54,26 +66,35 @@ function App() {
   return (
     <div className="app-root">
       <h1>Patient Encounters</h1>
-      <ul className="encounter-list">
-        {encounters.map((encounter, index) => (
-          <li key={encounter.id} className="encounter-item">
-            <div className="encounter-main">
-              <span className="encounter-number">{index + 1}.</span>
-              <span className="encounter-initials">
-                {encounter.patientInitials}
-              </span>
-              <span className="encounter-date">
-                {new Date(encounter.encounterDate).toLocaleString()}
-              </span>
-            </div>
-            <div className="encounter-meta">
-              <span className="encounter-type">{encounter.encounterType}</span>
-              <span className="encounter-status">{encounter.status}</span>
-            </div>
-          </li>
-        ))}
-      </ul>
-      <div className="encounter-loader">
+      <TableContainer component={Paper} sx={{ mb: 2 }}>
+        <Table size="small" aria-label="Patient encounters">
+          <TableHead>
+            <TableRow>
+              <TableCell sx={{ fontWeight: 600 }}>#</TableCell>
+              <TableCell sx={{ fontWeight: 600 }}>Patient</TableCell>
+              <TableCell sx={{ fontWeight: 600 }}>Date</TableCell>
+              <TableCell sx={{ fontWeight: 600 }}>Type</TableCell>
+              <TableCell sx={{ fontWeight: 600 }}>Status</TableCell>
+            </TableRow>
+          </TableHead>
+          <TableBody>
+            {encounters.map((encounter, index) => (
+              <TableRow key={encounter.id} hover>
+                <TableCell>{index + 1}</TableCell>
+                <TableCell>{encounter.patientInitials}</TableCell>
+                <TableCell>
+                  {new Date(encounter.encounterDate).toLocaleString()}
+                </TableCell>
+                <TableCell>
+                  {formatEncounterType(encounter.encounterType)}
+                </TableCell>
+                <TableCell>{encounter.status}</TableCell>
+              </TableRow>
+            ))}
+          </TableBody>
+        </Table>
+      </TableContainer>
+      <Box component="div" className="encounter-loader">
         {error ? (
           <>
             <p className="encounter-error">{error.message}</p>
@@ -98,7 +119,7 @@ function App() {
             {isValidating ? "Loading…" : "Load more"}
           </button>
         )}
-      </div>
+      </Box>
     </div>
   );
 }
