@@ -7,7 +7,7 @@
       "encounterDate": "2024-11-20T14:30:00Z",
       "encounterType": "therapy_session",
       "duration": 50,
-      "status": "completed",
+      "status": "scheduled",
       "notes": "Patient showed improvement in anxiety management and was receptive to cognitive restructuring techniques.",
       "assessments": [
         {
@@ -23,7 +23,7 @@
       "encounterDate": "2024-09-02T09:00:00Z",
       "encounterType": "intake_assessment",
       "duration": 60,
-      "status": "completed",
+      "status": "cancelled",
       "notes": "Initial intake focusing on history of depressive symptoms and current stressors.",
       "assessments": [
         {
@@ -39,7 +39,7 @@
       "encounterDate": "2024-09-03T13:30:00Z",
       "encounterType": "therapy_session",
       "duration": 50,
-      "status": "completed",
+      "status": "in_progress",
       "notes": "Reviewed coping strategies for panic episodes and introduced breathing exercises.",
       "assessments": [
         {
@@ -59,7 +59,7 @@
       "encounterDate": "2024-09-04T15:00:00Z",
       "encounterType": "medication_review",
       "duration": 30,
-      "status": "completed",
+      "status": "cancelled",
       "notes": "Discussed side effects of current SSRI and adjusted dosage based on reported fatigue."
     },
     {
@@ -69,7 +69,7 @@
       "encounterDate": "2024-09-05T10:15:00Z",
       "encounterType": "follow_up",
       "duration": 45,
-      "status": "completed",
+      "status": "in_progress",
       "notes": "Patient reported moderate improvement in mood; homework on activity scheduling reviewed.",
       "assessments": [
         {
@@ -99,7 +99,7 @@
       "encounterDate": "2024-09-09T09:30:00Z",
       "encounterType": "crisis_check_in",
       "duration": 30,
-      "status": "completed",
+      "status": "in_progress",
       "notes": "Brief check-in after recent crisis; no current suicidal intent reported.",
       "assessments": [
         {
@@ -115,7 +115,7 @@
       "encounterDate": "2024-09-09T14:00:00Z",
       "encounterType": "therapy_session",
       "duration": 45,
-      "status": "completed",
+      "status": "cancelled",
       "notes": "Introduced grounding techniques for dissociative symptoms.",
       "assessments": [
         {
@@ -145,7 +145,7 @@
       "encounterDate": "2024-09-11T08:45:00Z",
       "encounterType": "intake_assessment",
       "duration": 70,
-      "status": "completed",
+      "status": "in_progress",
       "notes": "Comprehensive intake covering trauma history and current sleep difficulties.",
       "assessments": [
         {
@@ -161,7 +161,7 @@
       "encounterDate": "2024-09-11T11:00:00Z",
       "encounterType": "medication_review",
       "duration": 25,
-      "status": "completed",
+      "status": "scheduled",
       "notes": "Reviewed adherence to mood stabilizer; patient reports improved sleep.",
       "assessments": [
         {
@@ -177,7 +177,7 @@
       "encounterDate": "2024-09-12T13:00:00Z",
       "encounterType": "therapy_session",
       "duration": 50,
-      "status": "completed",
+      "status": "scheduled",
       "notes": "Focused on behavioral activation and scheduling pleasurable activities."
     },
     {
@@ -187,7 +187,7 @@
       "encounterDate": "2024-09-13T15:15:00Z",
       "encounterType": "follow_up",
       "duration": 40,
-      "status": "completed",
+      "status": "in_progress",
       "notes": "Follow-up on anxiety management plan; patient reports reduced avoidance behaviors.",
       "assessments": [
         {
@@ -207,7 +207,7 @@
       "encounterDate": "2024-09-16T10:00:00Z",
       "encounterType": "therapy_session",
       "duration": 50,
-      "status": "completed",
+      "status": "in_progress",
       "notes": "Processed recent interpersonal conflict and identified core beliefs."
     },
     {
@@ -217,7 +217,7 @@
       "encounterDate": "2024-09-16T14:30:00Z",
       "encounterType": "intake_assessment",
       "duration": 65,
-      "status": "completed",
+      "status": "scheduled",
       "notes": "Initial assessment focusing on obsessive thoughts and compulsive rituals."
     },
     {
@@ -227,7 +227,7 @@
       "encounterDate": "2024-09-17T09:15:00Z",
       "encounterType": "therapy_session",
       "duration": 55,
-      "status": "completed",
+      "status": "scheduled",
       "notes": "Introduced exposure and response prevention framework; patient agreed to first homework task.",
       "assessments": [
         {
@@ -243,7 +243,7 @@
       "encounterDate": "2024-09-17T11:30:00Z",
       "encounterType": "medication_review",
       "duration": 30,
-      "status": "completed",
+      "status": "cancelled",
       "notes": "Reviewed tolerance of new anxiolytic; no adverse effects reported so far.",
       "assessments": [
         {
@@ -263,7 +263,7 @@
       "encounterDate": "2024-09-18T13:45:00Z",
       "encounterType": "therapy_session",
       "duration": 50,
-      "status": "completed",
+      "status": "in_progress",
       "notes": "Practiced cognitive restructuring for self-critical thoughts about parenting.",
       "assessments": [
         {
@@ -279,7 +279,7 @@
       "encounterDate": "2024-09-18T16:00:00Z",
       "encounterType": "group_therapy",
       "duration": 90,
-      "status": "completed",
+      "status": "scheduled",
       "notes": "Group session on mindfulness skills; patient engaged in body scan exercise.",
       "assessments": [
         {
@@ -299,7 +299,7 @@
       "encounterDate": "2024-09-19T09:00:00Z",
       "encounterType": "follow_up",
       "duration": 45,
-      "status": "completed",
+      "status": "in_progress",
       "notes": "Reviewed safety plan; no recent self-harm behaviors reported.",
       "assessments": [
         {
@@ -315,7 +315,7 @@
       "encounterDate": "2024-09-19T11:15:00Z",
       "encounterType": "therapy_session",
       "duration": 50,
-      "status": "completed",
+      "status": "in_progress",
       "notes": "Explored grief reactions related to recent loss and identified support network.",
       "assessments": [
         {
@@ -351,7 +351,7 @@
       "encounterDate": "2024-09-20T13:00:00Z",
       "encounterType": "therapy_session",
       "duration": 45,
-      "status": "completed",
+      "status": "in_progress",
       "notes": "Role-played social situations to build confidence in initiating conversations.",
       "assessments": [
         {
@@ -387,7 +387,7 @@
       "encounterDate": "2024-09-23T14:00:00Z",
       "encounterType": "therapy_session",
       "duration": 50,
-      "status": "completed",
+      "status": "cancelled",
       "notes": "Introduced thought records for tracking anxiety-provoking situations."
     },
     {
@@ -407,7 +407,7 @@
       "encounterDate": "2024-09-24T15:15:00Z",
       "encounterType": "therapy_session",
       "duration": 55,
-      "status": "completed",
+      "status": "scheduled",
       "notes": "Explored family-of-origin dynamics and their impact on current relationships."
     },
     {
@@ -427,7 +427,7 @@
       "encounterDate": "2024-09-25T13:30:00Z",
       "encounterType": "therapy_session",
       "duration": 45,
-      "status": "completed",
+      "status": "cancelled",
       "notes": "Worked on identifying early warning signs of mood shifts.",
       "assessments": [
         {
@@ -443,7 +443,7 @@
       "encounterDate": "2024-09-26T10:00:00Z",
       "encounterType": "group_therapy",
       "duration": 90,
-      "status": "completed",
+      "status": "scheduled",
       "notes": "Group focused on distress tolerance skills; patient participated in discussion.",
       "assessments": [
         {
@@ -463,7 +463,7 @@
       "encounterDate": "2024-09-26T15:00:00Z",
       "encounterType": "therapy_session",
       "duration": 50,
-      "status": "completed",
+      "status": "scheduled",
       "notes": "Reviewed progress on exposure homework; patient completed agreed-upon tasks."
     },
     {
@@ -473,7 +473,7 @@
       "encounterDate": "2024-09-27T09:30:00Z",
       "encounterType": "follow_up",
       "duration": 35,
-      "status": "completed",
+      "status": "cancelled",
       "notes": "Patient reports reduced frequency of nightmares after imagery rehearsal practice."
     },
     {
@@ -483,7 +483,7 @@
       "encounterDate": "2024-09-27T13:00:00Z",
       "encounterType": "therapy_session",
       "duration": 55,
-      "status": "completed",
+      "status": "in_progress",
       "notes": "Discussed values clarification and set long-term goals aligned with those values.",
       "assessments": [
         {
@@ -499,7 +499,7 @@
       "encounterDate": "2024-09-30T10:15:00Z",
       "encounterType": "intake_assessment",
       "duration": 60,
-      "status": "completed",
+      "status": "cancelled",
       "notes": "Intake focused on chronic pain and its relationship to mood and functioning."
     },
     {
@@ -509,7 +509,7 @@
       "encounterDate": "2024-09-30T14:00:00Z",
       "encounterType": "therapy_session",
       "duration": 45,
-      "status": "completed",
+      "status": "cancelled",
       "notes": "Introduced acceptance-based strategies for coping with persistent pain.",
       "assessments": [
         {
@@ -525,7 +525,7 @@
       "encounterDate": "2024-10-01T09:00:00Z",
       "encounterType": "medication_review",
       "duration": 25,
-      "status": "completed",
+      "status": "in_progress",
       "notes": "Reviewed blood pressure and lab results related to current medication regimen."
     },
     {
@@ -567,7 +567,7 @@
       "encounterDate": "2024-10-02T15:15:00Z",
       "encounterType": "therapy_session",
       "duration": 55,
-      "status": "completed",
+      "status": "scheduled",
       "notes": "Explored triggers for binge episodes and developed alternative coping strategies."
     },
     {
@@ -577,7 +577,7 @@
       "encounterDate": "2024-10-03T10:30:00Z",
       "encounterType": "group_therapy",
       "duration": 90,
-      "status": "completed",
+      "status": "scheduled",
       "notes": "Group session on interpersonal effectiveness; patient practiced assertive communication.",
       "assessments": [
         {
@@ -597,7 +597,7 @@
       "encounterDate": "2024-10-03T14:30:00Z",
       "encounterType": "therapy_session",
       "duration": 50,
-      "status": "completed",
+      "status": "in_progress",
       "notes": "Reviewed progress on reducing alcohol use and identified high-risk situations."
     },
     {
@@ -607,7 +607,7 @@
       "encounterDate": "2024-10-04T09:00:00Z",
       "encounterType": "intake_assessment",
       "duration": 65,
-      "status": "completed",
+      "status": "scheduled",
       "notes": "Initial assessment focused on compulsive gambling behavior and financial impact.",
       "assessments": [
         {
@@ -627,7 +627,7 @@
       "encounterDate": "2024-10-04T11:15:00Z",
       "encounterType": "therapy_session",
       "duration": 45,
-      "status": "completed",
+      "status": "in_progress",
       "notes": "Developed a behavior plan to limit access to gambling triggers.",
       "assessments": [
         {
@@ -643,7 +643,7 @@
       "encounterDate": "2024-10-07T10:00:00Z",
       "encounterType": "follow_up",
       "duration": 40,
-      "status": "completed",
+      "status": "scheduled",
       "notes": "Patient reports two weeks abstinent from gambling; reinforced progress.",
       "assessments": [
         {
@@ -659,7 +659,7 @@
       "encounterDate": "2024-10-07T13:30:00Z",
       "encounterType": "therapy_session",
       "duration": 55,
-      "status": "completed",
+      "status": "scheduled",
       "notes": "Explored guilt and shame related to financial consequences."
     },
     {
@@ -669,7 +669,7 @@
       "encounterDate": "2024-10-08T09:15:00Z",
       "encounterType": "therapy_session",
       "duration": 50,
-      "status": "completed",
+      "status": "in_progress",
       "notes": "Worked on identifying values around parenting and aligning behaviors with those values.",
       "assessments": [
         {
@@ -685,7 +685,7 @@
       "encounterDate": "2024-10-08T11:30:00Z",
       "encounterType": "medication_review",
       "duration": 30,
-      "status": "completed",
+      "status": "cancelled",
       "notes": "Assessed side effects of new antipsychotic; mild weight gain discussed.",
       "assessments": [
         {

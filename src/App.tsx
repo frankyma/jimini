@@ -120,7 +120,7 @@ function App() {
                 <TableCell>
                   {formatEncounterType(encounter.encounterType)}
                 </TableCell>
-                <TableCell>{encounter.status}</TableCell>
+                <TableCell>{formatEncounterType(encounter.status)}</TableCell>
               </TableRow>
             ))}
           </TableBody>
