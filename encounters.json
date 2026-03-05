@@ -753,6 +753,1620 @@
           "score": 0
         }
       ]
+    },
+    {
+      "id": "enc_050",
+      "patientId": "pat_050",
+      "patientInitials": "M.E.",
+      "encounterDate": "2024-10-10T13:00:00Z",
+      "encounterType": "therapy_session",
+      "duration": 25,
+      "status": "completed",
+      "notes": "Patient showed improvement in anxiety management.",
+      "assessments": [
+        {
+          "name": "PHQ-9",
+          "score": 1
+        },
+        {
+          "name": "GAD-7",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "id": "enc_051",
+      "patientId": "pat_051",
+      "patientInitials": "T.P.",
+      "encounterDate": "2024-10-10T15:15:00Z",
+      "encounterType": "intake_assessment",
+      "duration": 30,
+      "status": "scheduled",
+      "notes": "Reviewed coping strategies and introduced new techniques.",
+      "assessments": [
+        {
+          "name": "GAD-7",
+          "score": 8
+        }
+      ]
+    },
+    {
+      "id": "enc_052",
+      "patientId": "pat_052",
+      "patientInitials": "A.A.",
+      "encounterDate": "2024-10-10T17:30:00Z",
+      "encounterType": "medication_review",
+      "duration": 35,
+      "status": "cancelled",
+      "notes": "Discussed medication adjustments and side effects.",
+      "assessments": [
+        {
+          "name": "PCL-5",
+          "score": 15
+        },
+        {
+          "name": "PHQ-9",
+          "score": 8
+        }
+      ]
+    },
+    {
+      "id": "enc_053",
+      "patientId": "pat_053",
+      "patientInitials": "H.L.",
+      "encounterDate": "2024-10-11T19:00:00Z",
+      "encounterType": "follow_up",
+      "duration": 40,
+      "status": "in_progress",
+      "notes": "Follow-up on previous session goals and progress.",
+      "assessments": [
+        {
+          "name": "PHQ-9",
+          "score": 2
+        }
+      ]
+    },
+    {
+      "id": "enc_054",
+      "patientId": "pat_054",
+      "patientInitials": "O.W.",
+      "encounterDate": "2024-10-11T13:15:00Z",
+      "encounterType": "group_therapy",
+      "duration": 45,
+      "status": "completed",
+      "notes": "Group discussion on emotion regulation skills.",
+      "assessments": [
+        {
+          "name": "GAD-7",
+          "score": 9
+        }
+      ]
+    },
+    {
+      "id": "enc_055",
+      "patientId": "pat_055",
+      "patientInitials": "V.H.",
+      "encounterDate": "2024-10-11T15:30:00Z",
+      "encounterType": "crisis_check_in",
+      "duration": 50,
+      "status": "scheduled",
+      "notes": "Brief check-in; safety plan reviewed.",
+      "assessments": [
+        {
+          "name": "PCL-5",
+          "score": 16
+        }
+      ]
+    },
+    {
+      "id": "enc_056",
+      "patientId": "pat_056",
+      "patientInitials": "C.S.",
+      "encounterDate": "2024-10-12T17:00:00Z",
+      "encounterType": "therapy_session",
+      "duration": 55,
+      "status": "cancelled",
+      "notes": "Explored cognitive distortions and practiced reframing.",
+      "assessments": [
+        {
+          "name": "PHQ-9",
+          "score": 3
+        },
+        {
+          "name": "GAD-7",
+          "score": 7
+        }
+      ]
+    },
+    {
+      "id": "enc_057",
+      "patientId": "pat_057",
+      "patientInitials": "J.D.",
+      "encounterDate": "2024-10-12T19:15:00Z",
+      "encounterType": "intake_assessment",
+      "duration": 60,
+      "status": "in_progress",
+      "notes": "Initial assessment covering history and current symptoms.",
+      "assessments": [
+        {
+          "name": "GAD-7",
+          "score": 10
+        }
+      ]
+    },
+    {
+      "id": "enc_058",
+      "patientId": "pat_058",
+      "patientInitials": "Q.O.",
+      "encounterDate": "2024-10-12T13:30:00Z",
+      "encounterType": "medication_review",
+      "duration": 65,
+      "status": "completed",
+      "notes": "Medication review; dosage adjusted based on response."
+    },
+    {
+      "id": "enc_059",
+      "patientId": "pat_059",
+      "patientInitials": "X.Z.",
+      "encounterDate": "2024-10-13T15:00:00Z",
+      "encounterType": "follow_up",
+      "duration": 70,
+      "status": "scheduled",
+      "notes": "Patient reported improved sleep with new routine.",
+      "assessments": [
+        {
+          "name": "PHQ-9",
+          "score": 4
+        },
+        {
+          "name": "GAD-7",
+          "score": 10
+        }
+      ]
+    },
+    {
+      "id": "enc_060",
+      "patientId": "pat_060",
+      "patientInitials": "E.K.",
+      "encounterDate": "2024-10-13T17:15:00Z",
+      "encounterType": "group_therapy",
+      "duration": 90,
+      "status": "cancelled",
+      "notes": "Worked on exposure hierarchy for anxiety.",
+      "assessments": [
+        {
+          "name": "GAD-7",
+          "score": 11
+        },
+        {
+          "name": "PCL-5",
+          "score": 6
+        }
+      ]
+    },
+    {
+      "id": "enc_061",
+      "patientId": "pat_061",
+      "patientInitials": "L.V.",
+      "encounterDate": "2024-10-13T19:30:00Z",
+      "encounterType": "crisis_check_in",
+      "duration": 25,
+      "status": "in_progress",
+      "notes": "Introduced mindfulness-based stress reduction.",
+      "assessments": [
+        {
+          "name": "PCL-5",
+          "score": 18
+        },
+        {
+          "name": "PHQ-9",
+          "score": 2
+        }
+      ]
+    },
+    {
+      "id": "enc_062",
+      "patientId": "pat_062",
+      "patientInitials": "S.G.",
+      "encounterDate": "2024-10-14T13:00:00Z",
+      "encounterType": "therapy_session",
+      "duration": 30,
+      "status": "completed",
+      "notes": "Discussed relationship patterns and attachment."
+    },
+    {
+      "id": "enc_063",
+      "patientId": "pat_063",
+      "patientInitials": "Z.R.",
+      "encounterDate": "2024-10-14T15:15:00Z",
+      "encounterType": "intake_assessment",
+      "duration": 35,
+      "status": "scheduled",
+      "notes": "Reviewed homework and set new behavioral goals.",
+      "assessments": [
+        {
+          "name": "GAD-7",
+          "score": 12
+        },
+        {
+          "name": "PCL-5",
+          "score": 9
+        }
+      ]
+    },
+    {
+      "id": "enc_064",
+      "patientId": "pat_064",
+      "patientInitials": "G.C.",
+      "encounterDate": "2024-10-14T17:30:00Z",
+      "encounterType": "medication_review",
+      "duration": 40,
+      "status": "cancelled",
+      "notes": "Crisis intervention; stabilized and referred.",
+      "assessments": [
+        {
+          "name": "PCL-5",
+          "score": 19
+        }
+      ]
+    },
+    {
+      "id": "enc_065",
+      "patientId": "pat_065",
+      "patientInitials": "N.N.",
+      "encounterDate": "2024-10-15T19:00:00Z",
+      "encounterType": "follow_up",
+      "duration": 45,
+      "status": "in_progress",
+      "notes": "Patient showed improvement in anxiety management.",
+      "assessments": [
+        {
+          "name": "PHQ-9",
+          "score": 6
+        },
+        {
+          "name": "GAD-7",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "id": "enc_066",
+      "patientId": "pat_066",
+      "patientInitials": "U.Y.",
+      "encounterDate": "2024-10-15T13:15:00Z",
+      "encounterType": "group_therapy",
+      "duration": 50,
+      "status": "completed",
+      "notes": "Reviewed coping strategies and introduced new techniques.",
+      "assessments": [
+        {
+          "name": "GAD-7",
+          "score": 13
+        },
+        {
+          "name": "PCL-5",
+          "score": 12
+        }
+      ]
+    },
+    {
+      "id": "enc_067",
+      "patientId": "pat_067",
+      "patientInitials": "B.J.",
+      "encounterDate": "2024-10-15T15:30:00Z",
+      "encounterType": "crisis_check_in",
+      "duration": 55,
+      "status": "scheduled",
+      "notes": "Discussed medication adjustments and side effects.",
+      "assessments": [
+        {
+          "name": "PCL-5",
+          "score": 20
+        },
+        {
+          "name": "PHQ-9",
+          "score": 8
+        }
+      ]
+    },
+    {
+      "id": "enc_068",
+      "patientId": "pat_068",
+      "patientInitials": "I.U.",
+      "encounterDate": "2024-10-16T17:00:00Z",
+      "encounterType": "therapy_session",
+      "duration": 60,
+      "status": "cancelled",
+      "notes": "Follow-up on previous session goals and progress.",
+      "assessments": [
+        {
+          "name": "PHQ-9",
+          "score": 7
+        }
+      ]
+    },
+    {
+      "id": "enc_069",
+      "patientId": "pat_069",
+      "patientInitials": "P.F.",
+      "encounterDate": "2024-10-16T19:15:00Z",
+      "encounterType": "intake_assessment",
+      "duration": 65,
+      "status": "in_progress",
+      "notes": "Group discussion on emotion regulation skills."
+    },
+    {
+      "id": "enc_070",
+      "patientId": "pat_070",
+      "patientInitials": "W.Q.",
+      "encounterDate": "2024-10-16T13:30:00Z",
+      "encounterType": "medication_review",
+      "duration": 70,
+      "status": "completed",
+      "notes": "Brief check-in; safety plan reviewed.",
+      "assessments": [
+        {
+          "name": "PCL-5",
+          "score": 1
+        },
+        {
+          "name": "PHQ-9",
+          "score": 11
+        }
+      ]
+    },
+    {
+      "id": "enc_071",
+      "patientId": "pat_071",
+      "patientInitials": "D.B.",
+      "encounterDate": "2024-10-17T15:00:00Z",
+      "encounterType": "follow_up",
+      "duration": 90,
+      "status": "scheduled",
+      "notes": "Explored cognitive distortions and practiced reframing."
+    },
+    {
+      "id": "enc_072",
+      "patientId": "pat_072",
+      "patientInitials": "K.M.",
+      "encounterDate": "2024-10-17T17:15:00Z",
+      "encounterType": "group_therapy",
+      "duration": 25,
+      "status": "cancelled",
+      "notes": "Initial assessment covering history and current symptoms.",
+      "assessments": [
+        {
+          "name": "GAD-7",
+          "score": 15
+        }
+      ]
+    },
+    {
+      "id": "enc_073",
+      "patientId": "pat_073",
+      "patientInitials": "R.X.",
+      "encounterDate": "2024-10-17T19:30:00Z",
+      "encounterType": "crisis_check_in",
+      "duration": 30,
+      "status": "in_progress",
+      "notes": "Medication review; dosage adjusted based on response.",
+      "assessments": [
+        {
+          "name": "PCL-5",
+          "score": 2
+        }
+      ]
+    },
+    {
+      "id": "enc_074",
+      "patientId": "pat_074",
+      "patientInitials": "Y.I.",
+      "encounterDate": "2024-10-18T13:00:00Z",
+      "encounterType": "therapy_session",
+      "duration": 35,
+      "status": "completed",
+      "notes": "Patient reported improved sleep with new routine."
+    },
+    {
+      "id": "enc_075",
+      "patientId": "pat_075",
+      "patientInitials": "F.T.",
+      "encounterDate": "2024-10-18T15:15:00Z",
+      "encounterType": "intake_assessment",
+      "duration": 40,
+      "status": "scheduled",
+      "notes": "Worked on exposure hierarchy for anxiety.",
+      "assessments": [
+        {
+          "name": "GAD-7",
+          "score": 16
+        },
+        {
+          "name": "PCL-5",
+          "score": 6
+        }
+      ]
+    },
+    {
+      "id": "enc_076",
+      "patientId": "pat_076",
+      "patientInitials": "M.E.",
+      "encounterDate": "2024-10-18T17:30:00Z",
+      "encounterType": "medication_review",
+      "duration": 45,
+      "status": "cancelled",
+      "notes": "Introduced mindfulness-based stress reduction."
+    },
+    {
+      "id": "enc_077",
+      "patientId": "pat_077",
+      "patientInitials": "T.P.",
+      "encounterDate": "2024-10-19T19:00:00Z",
+      "encounterType": "follow_up",
+      "duration": 50,
+      "status": "in_progress",
+      "notes": "Discussed relationship patterns and attachment.",
+      "assessments": [
+        {
+          "name": "PHQ-9",
+          "score": 10
+        }
+      ]
+    },
+    {
+      "id": "enc_078",
+      "patientId": "pat_078",
+      "patientInitials": "A.A.",
+      "encounterDate": "2024-10-19T13:15:00Z",
+      "encounterType": "group_therapy",
+      "duration": 55,
+      "status": "completed",
+      "notes": "Reviewed homework and set new behavioral goals."
+    },
+    {
+      "id": "enc_079",
+      "patientId": "pat_079",
+      "patientInitials": "H.L.",
+      "encounterDate": "2024-10-19T15:30:00Z",
+      "encounterType": "crisis_check_in",
+      "duration": 60,
+      "status": "scheduled",
+      "notes": "Crisis intervention; stabilized and referred.",
+      "assessments": [
+        {
+          "name": "PCL-5",
+          "score": 4
+        }
+      ]
+    },
+    {
+      "id": "enc_080",
+      "patientId": "pat_080",
+      "patientInitials": "O.W.",
+      "encounterDate": "2024-10-20T17:00:00Z",
+      "encounterType": "therapy_session",
+      "duration": 65,
+      "status": "cancelled",
+      "notes": "Patient showed improvement in anxiety management.",
+      "assessments": [
+        {
+          "name": "PHQ-9",
+          "score": 11
+        },
+        {
+          "name": "GAD-7",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "id": "enc_081",
+      "patientId": "pat_081",
+      "patientInitials": "V.H.",
+      "encounterDate": "2024-10-20T19:15:00Z",
+      "encounterType": "intake_assessment",
+      "duration": 70,
+      "status": "in_progress",
+      "notes": "Reviewed coping strategies and introduced new techniques.",
+      "assessments": [
+        {
+          "name": "GAD-7",
+          "score": 18
+        }
+      ]
+    },
+    {
+      "id": "enc_082",
+      "patientId": "pat_082",
+      "patientInitials": "C.S.",
+      "encounterDate": "2024-10-20T13:30:00Z",
+      "encounterType": "medication_review",
+      "duration": 90,
+      "status": "completed",
+      "notes": "Discussed medication adjustments and side effects."
+    },
+    {
+      "id": "enc_083",
+      "patientId": "pat_083",
+      "patientInitials": "J.D.",
+      "encounterDate": "2024-10-21T15:00:00Z",
+      "encounterType": "follow_up",
+      "duration": 25,
+      "status": "scheduled",
+      "notes": "Follow-up on previous session goals and progress.",
+      "assessments": [
+        {
+          "name": "PHQ-9",
+          "score": 12
+        }
+      ]
+    },
+    {
+      "id": "enc_084",
+      "patientId": "pat_084",
+      "patientInitials": "Q.O.",
+      "encounterDate": "2024-10-21T17:15:00Z",
+      "encounterType": "group_therapy",
+      "duration": 30,
+      "status": "cancelled",
+      "notes": "Group discussion on emotion regulation skills.",
+      "assessments": [
+        {
+          "name": "GAD-7",
+          "score": 19
+        },
+        {
+          "name": "PCL-5",
+          "score": 15
+        }
+      ]
+    },
+    {
+      "id": "enc_085",
+      "patientId": "pat_085",
+      "patientInitials": "X.Z.",
+      "encounterDate": "2024-10-21T19:30:00Z",
+      "encounterType": "crisis_check_in",
+      "duration": 35,
+      "status": "in_progress",
+      "notes": "Brief check-in; safety plan reviewed.",
+      "assessments": [
+        {
+          "name": "PCL-5",
+          "score": 6
+        },
+        {
+          "name": "PHQ-9",
+          "score": 11
+        }
+      ]
+    },
+    {
+      "id": "enc_086",
+      "patientId": "pat_086",
+      "patientInitials": "E.K.",
+      "encounterDate": "2024-10-22T13:00:00Z",
+      "encounterType": "therapy_session",
+      "duration": 40,
+      "status": "completed",
+      "notes": "Explored cognitive distortions and practiced reframing."
+    },
+    {
+      "id": "enc_087",
+      "patientId": "pat_087",
+      "patientInitials": "L.V.",
+      "encounterDate": "2024-10-22T15:15:00Z",
+      "encounterType": "intake_assessment",
+      "duration": 45,
+      "status": "scheduled",
+      "notes": "Initial assessment covering history and current symptoms.",
+      "assessments": [
+        {
+          "name": "GAD-7",
+          "score": 20
+        }
+      ]
+    },
+    {
+      "id": "enc_088",
+      "patientId": "pat_088",
+      "patientInitials": "S.G.",
+      "encounterDate": "2024-10-22T17:30:00Z",
+      "encounterType": "medication_review",
+      "duration": 50,
+      "status": "cancelled",
+      "notes": "Medication review; dosage adjusted based on response.",
+      "assessments": [
+        {
+          "name": "PCL-5",
+          "score": 7
+        }
+      ]
+    },
+    {
+      "id": "enc_089",
+      "patientId": "pat_089",
+      "patientInitials": "Z.R.",
+      "encounterDate": "2024-10-23T19:00:00Z",
+      "encounterType": "follow_up",
+      "duration": 55,
+      "status": "in_progress",
+      "notes": "Patient reported improved sleep with new routine."
+    },
+    {
+      "id": "enc_090",
+      "patientId": "pat_090",
+      "patientInitials": "G.C.",
+      "encounterDate": "2024-10-23T13:15:00Z",
+      "encounterType": "group_therapy",
+      "duration": 60,
+      "status": "completed",
+      "notes": "Worked on exposure hierarchy for anxiety."
+    },
+    {
+      "id": "enc_091",
+      "patientId": "pat_091",
+      "patientInitials": "N.N.",
+      "encounterDate": "2024-10-23T15:30:00Z",
+      "encounterType": "crisis_check_in",
+      "duration": 65,
+      "status": "scheduled",
+      "notes": "Introduced mindfulness-based stress reduction.",
+      "assessments": [
+        {
+          "name": "PCL-5",
+          "score": 8
+        },
+        {
+          "name": "PHQ-9",
+          "score": 2
+        }
+      ]
+    },
+    {
+      "id": "enc_092",
+      "patientId": "pat_092",
+      "patientInitials": "U.Y.",
+      "encounterDate": "2024-10-24T17:00:00Z",
+      "encounterType": "therapy_session",
+      "duration": 70,
+      "status": "cancelled",
+      "notes": "Discussed relationship patterns and attachment.",
+      "assessments": [
+        {
+          "name": "PHQ-9",
+          "score": 15
+        }
+      ]
+    },
+    {
+      "id": "enc_093",
+      "patientId": "pat_093",
+      "patientInitials": "B.J.",
+      "encounterDate": "2024-10-24T19:15:00Z",
+      "encounterType": "intake_assessment",
+      "duration": 90,
+      "status": "in_progress",
+      "notes": "Reviewed homework and set new behavioral goals.",
+      "assessments": [
+        {
+          "name": "GAD-7",
+          "score": 2
+        }
+      ]
+    },
+    {
+      "id": "enc_094",
+      "patientId": "pat_094",
+      "patientInitials": "I.U.",
+      "encounterDate": "2024-10-24T13:30:00Z",
+      "encounterType": "medication_review",
+      "duration": 25,
+      "status": "completed",
+      "notes": "Crisis intervention; stabilized and referred.",
+      "assessments": [
+        {
+          "name": "PCL-5",
+          "score": 9
+        }
+      ]
+    },
+    {
+      "id": "enc_095",
+      "patientId": "pat_095",
+      "patientInitials": "P.F.",
+      "encounterDate": "2024-10-25T15:00:00Z",
+      "encounterType": "follow_up",
+      "duration": 30,
+      "status": "scheduled",
+      "notes": "Patient showed improvement in anxiety management.",
+      "assessments": [
+        {
+          "name": "PHQ-9",
+          "score": 16
+        },
+        {
+          "name": "GAD-7",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "id": "enc_096",
+      "patientId": "pat_096",
+      "patientInitials": "W.Q.",
+      "encounterDate": "2024-10-25T17:15:00Z",
+      "encounterType": "group_therapy",
+      "duration": 35,
+      "status": "cancelled",
+      "notes": "Reviewed coping strategies and introduced new techniques.",
+      "assessments": [
+        {
+          "name": "GAD-7",
+          "score": 3
+        },
+        {
+          "name": "PCL-5",
+          "score": 12
+        }
+      ]
+    },
+    {
+      "id": "enc_097",
+      "patientId": "pat_097",
+      "patientInitials": "D.B.",
+      "encounterDate": "2024-10-25T19:30:00Z",
+      "encounterType": "crisis_check_in",
+      "duration": 40,
+      "status": "in_progress",
+      "notes": "Discussed medication adjustments and side effects."
+    },
+    {
+      "id": "enc_098",
+      "patientId": "pat_098",
+      "patientInitials": "K.M.",
+      "encounterDate": "2024-10-26T13:00:00Z",
+      "encounterType": "therapy_session",
+      "duration": 45,
+      "status": "completed",
+      "notes": "Follow-up on previous session goals and progress."
+    },
+    {
+      "id": "enc_099",
+      "patientId": "pat_099",
+      "patientInitials": "R.X.",
+      "encounterDate": "2024-10-26T15:15:00Z",
+      "encounterType": "intake_assessment",
+      "duration": 50,
+      "status": "scheduled",
+      "notes": "Group discussion on emotion regulation skills.",
+      "assessments": [
+        {
+          "name": "GAD-7",
+          "score": 4
+        },
+        {
+          "name": "PCL-5",
+          "score": 15
+        }
+      ]
+    },
+    {
+      "id": "enc_100",
+      "patientId": "pat_100",
+      "patientInitials": "Y.I.",
+      "encounterDate": "2024-10-26T17:30:00Z",
+      "encounterType": "medication_review",
+      "duration": 55,
+      "status": "cancelled",
+      "notes": "Brief check-in; safety plan reviewed.",
+      "assessments": [
+        {
+          "name": "PCL-5",
+          "score": 11
+        }
+      ]
+    },
+    {
+      "id": "enc_101",
+      "patientId": "pat_101",
+      "patientInitials": "F.T.",
+      "encounterDate": "2024-10-27T19:00:00Z",
+      "encounterType": "follow_up",
+      "duration": 60,
+      "status": "in_progress",
+      "notes": "Explored cognitive distortions and practiced reframing.",
+      "assessments": [
+        {
+          "name": "PHQ-9",
+          "score": 18
+        },
+        {
+          "name": "GAD-7",
+          "score": 7
+        }
+      ]
+    },
+    {
+      "id": "enc_102",
+      "patientId": "pat_102",
+      "patientInitials": "M.E.",
+      "encounterDate": "2024-10-27T13:15:00Z",
+      "encounterType": "group_therapy",
+      "duration": 65,
+      "status": "completed",
+      "notes": "Initial assessment covering history and current symptoms.",
+      "assessments": [
+        {
+          "name": "GAD-7",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": "enc_103",
+      "patientId": "pat_103",
+      "patientInitials": "T.P.",
+      "encounterDate": "2024-10-27T15:30:00Z",
+      "encounterType": "crisis_check_in",
+      "duration": 70,
+      "status": "scheduled",
+      "notes": "Medication review; dosage adjusted based on response."
+    },
+    {
+      "id": "enc_104",
+      "patientId": "pat_104",
+      "patientInitials": "A.A.",
+      "encounterDate": "2024-10-28T17:00:00Z",
+      "encounterType": "therapy_session",
+      "duration": 90,
+      "status": "cancelled",
+      "notes": "Patient reported improved sleep with new routine.",
+      "assessments": [
+        {
+          "name": "PHQ-9",
+          "score": 19
+        }
+      ]
+    },
+    {
+      "id": "enc_105",
+      "patientId": "pat_105",
+      "patientInitials": "H.L.",
+      "encounterDate": "2024-10-28T19:15:00Z",
+      "encounterType": "intake_assessment",
+      "duration": 25,
+      "status": "in_progress",
+      "notes": "Worked on exposure hierarchy for anxiety.",
+      "assessments": [
+        {
+          "name": "GAD-7",
+          "score": 6
+        },
+        {
+          "name": "PCL-5",
+          "score": 6
+        }
+      ]
+    },
+    {
+      "id": "enc_106",
+      "patientId": "pat_106",
+      "patientInitials": "O.W.",
+      "encounterDate": "2024-10-28T13:30:00Z",
+      "encounterType": "medication_review",
+      "duration": 30,
+      "status": "completed",
+      "notes": "Introduced mindfulness-based stress reduction."
+    },
+    {
+      "id": "enc_107",
+      "patientId": "pat_107",
+      "patientInitials": "V.H.",
+      "encounterDate": "2024-10-29T15:00:00Z",
+      "encounterType": "follow_up",
+      "duration": 35,
+      "status": "scheduled",
+      "notes": "Discussed relationship patterns and attachment.",
+      "assessments": [
+        {
+          "name": "PHQ-9",
+          "score": 20
+        }
+      ]
+    },
+    {
+      "id": "enc_108",
+      "patientId": "pat_108",
+      "patientInitials": "C.S.",
+      "encounterDate": "2024-10-29T17:15:00Z",
+      "encounterType": "group_therapy",
+      "duration": 40,
+      "status": "cancelled",
+      "notes": "Reviewed homework and set new behavioral goals.",
+      "assessments": [
+        {
+          "name": "GAD-7",
+          "score": 7
+        }
+      ]
+    },
+    {
+      "id": "enc_109",
+      "patientId": "pat_109",
+      "patientInitials": "J.D.",
+      "encounterDate": "2024-10-29T19:30:00Z",
+      "encounterType": "crisis_check_in",
+      "duration": 45,
+      "status": "in_progress",
+      "notes": "Crisis intervention; stabilized and referred.",
+      "assessments": [
+        {
+          "name": "PCL-5",
+          "score": 14
+        },
+        {
+          "name": "PHQ-9",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": "enc_110",
+      "patientId": "pat_110",
+      "patientInitials": "Q.O.",
+      "encounterDate": "2024-10-30T13:00:00Z",
+      "encounterType": "therapy_session",
+      "duration": 50,
+      "status": "completed",
+      "notes": "Patient showed improvement in anxiety management."
+    },
+    {
+      "id": "enc_111",
+      "patientId": "pat_111",
+      "patientInitials": "X.Z.",
+      "encounterDate": "2024-10-30T15:15:00Z",
+      "encounterType": "intake_assessment",
+      "duration": 55,
+      "status": "scheduled",
+      "notes": "Reviewed coping strategies and introduced new techniques.",
+      "assessments": [
+        {
+          "name": "GAD-7",
+          "score": 8
+        }
+      ]
+    },
+    {
+      "id": "enc_112",
+      "patientId": "pat_112",
+      "patientInitials": "E.K.",
+      "encounterDate": "2024-10-30T17:30:00Z",
+      "encounterType": "medication_review",
+      "duration": 60,
+      "status": "cancelled",
+      "notes": "Discussed medication adjustments and side effects.",
+      "assessments": [
+        {
+          "name": "PCL-5",
+          "score": 15
+        }
+      ]
+    },
+    {
+      "id": "enc_113",
+      "patientId": "pat_113",
+      "patientInitials": "L.V.",
+      "encounterDate": "2024-10-31T19:00:00Z",
+      "encounterType": "follow_up",
+      "duration": 65,
+      "status": "in_progress",
+      "notes": "Follow-up on previous session goals and progress.",
+      "assessments": [
+        {
+          "name": "PHQ-9",
+          "score": 2
+        }
+      ]
+    },
+    {
+      "id": "enc_114",
+      "patientId": "pat_114",
+      "patientInitials": "S.G.",
+      "encounterDate": "2024-10-31T13:15:00Z",
+      "encounterType": "group_therapy",
+      "duration": 70,
+      "status": "completed",
+      "notes": "Group discussion on emotion regulation skills.",
+      "assessments": [
+        {
+          "name": "GAD-7",
+          "score": 9
+        },
+        {
+          "name": "PCL-5",
+          "score": 15
+        }
+      ]
+    },
+    {
+      "id": "enc_115",
+      "patientId": "pat_115",
+      "patientInitials": "Z.R.",
+      "encounterDate": "2024-10-31T15:30:00Z",
+      "encounterType": "crisis_check_in",
+      "duration": 90,
+      "status": "scheduled",
+      "notes": "Brief check-in; safety plan reviewed.",
+      "assessments": [
+        {
+          "name": "PCL-5",
+          "score": 16
+        },
+        {
+          "name": "PHQ-9",
+          "score": 11
+        }
+      ]
+    },
+    {
+      "id": "enc_116",
+      "patientId": "pat_116",
+      "patientInitials": "G.C.",
+      "encounterDate": "2024-11-01T17:00:00Z",
+      "encounterType": "therapy_session",
+      "duration": 25,
+      "status": "cancelled",
+      "notes": "Explored cognitive distortions and practiced reframing.",
+      "assessments": [
+        {
+          "name": "PHQ-9",
+          "score": 3
+        },
+        {
+          "name": "GAD-7",
+          "score": 7
+        }
+      ]
+    },
+    {
+      "id": "enc_117",
+      "patientId": "pat_117",
+      "patientInitials": "N.N.",
+      "encounterDate": "2024-11-01T19:15:00Z",
+      "encounterType": "intake_assessment",
+      "duration": 30,
+      "status": "in_progress",
+      "notes": "Initial assessment covering history and current symptoms.",
+      "assessments": [
+        {
+          "name": "GAD-7",
+          "score": 10
+        },
+        {
+          "name": "PCL-5",
+          "score": 3
+        }
+      ]
+    },
+    {
+      "id": "enc_118",
+      "patientId": "pat_118",
+      "patientInitials": "U.Y.",
+      "encounterDate": "2024-11-01T13:30:00Z",
+      "encounterType": "medication_review",
+      "duration": 35,
+      "status": "completed",
+      "notes": "Medication review; dosage adjusted based on response."
+    },
+    {
+      "id": "enc_119",
+      "patientId": "pat_119",
+      "patientInitials": "B.J.",
+      "encounterDate": "2024-11-02T15:00:00Z",
+      "encounterType": "follow_up",
+      "duration": 40,
+      "status": "scheduled",
+      "notes": "Patient reported improved sleep with new routine."
+    },
+    {
+      "id": "enc_120",
+      "patientId": "pat_120",
+      "patientInitials": "I.A.",
+      "encounterDate": "2024-11-01T13:00:00Z",
+      "encounterType": "therapy_session",
+      "duration": 25,
+      "status": "completed",
+      "notes": "Patient demonstrated progress with behavioral activation.",
+      "assessments": [
+        {
+          "name": "PHQ-9",
+          "score": 1
+        },
+        {
+          "name": "GAD-7",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "id": "enc_121",
+      "patientId": "pat_121",
+      "patientInitials": "P.N.",
+      "encounterDate": "2024-11-01T15:10:00Z",
+      "encounterType": "intake_assessment",
+      "duration": 30,
+      "status": "scheduled",
+      "notes": "Reviewed relapse prevention strategies.",
+      "assessments": [
+        {
+          "name": "GAD-7",
+          "score": 8
+        },
+        {
+          "name": "PCL-5",
+          "score": 12
+        }
+      ]
+    },
+    {
+      "id": "enc_122",
+      "patientId": "pat_122",
+      "patientInitials": "W.A.",
+      "encounterDate": "2024-11-02T17:20:00Z",
+      "encounterType": "medication_review",
+      "duration": 40,
+      "status": "cancelled",
+      "notes": "Discussed family dynamics and communication patterns."
+    },
+    {
+      "id": "enc_123",
+      "patientId": "pat_123",
+      "patientInitials": "D.N.",
+      "encounterDate": "2024-11-02T19:30:00Z",
+      "encounterType": "follow_up",
+      "duration": 45,
+      "status": "in_progress",
+      "notes": "Medication titration; patient tolerating well."
+    },
+    {
+      "id": "enc_124",
+      "patientId": "pat_124",
+      "patientInitials": "K.A.",
+      "encounterDate": "2024-11-03T14:40:00Z",
+      "encounterType": "group_therapy",
+      "duration": 50,
+      "status": "completed",
+      "notes": "Explored trauma narrative and processing.",
+      "assessments": [
+        {
+          "name": "GAD-7",
+          "score": 11
+        },
+        {
+          "name": "PCL-5",
+          "score": 9
+        }
+      ]
+    },
+    {
+      "id": "enc_125",
+      "patientId": "pat_125",
+      "patientInitials": "R.N.",
+      "encounterDate": "2024-11-03T16:00:00Z",
+      "encounterType": "crisis_check_in",
+      "duration": 55,
+      "status": "scheduled",
+      "notes": "Safety assessment completed; no acute risk.",
+      "assessments": [
+        {
+          "name": "PCL-5",
+          "score": 18
+        }
+      ]
+    },
+    {
+      "id": "enc_126",
+      "patientId": "pat_126",
+      "patientInitials": "Y.A.",
+      "encounterDate": "2024-11-04T18:10:00Z",
+      "encounterType": "therapy_session",
+      "duration": 60,
+      "status": "cancelled",
+      "notes": "Worked on social anxiety exposure hierarchy.",
+      "assessments": [
+        {
+          "name": "PHQ-9",
+          "score": 7
+        },
+        {
+          "name": "GAD-7",
+          "score": 7
+        }
+      ]
+    },
+    {
+      "id": "enc_127",
+      "patientId": "pat_127",
+      "patientInitials": "F.N.",
+      "encounterDate": "2024-11-04T20:20:00Z",
+      "encounterType": "intake_assessment",
+      "duration": 70,
+      "status": "in_progress",
+      "notes": "Intake for eating disorder; obtained detailed history.",
+      "assessments": [
+        {
+          "name": "GAD-7",
+          "score": 14
+        }
+      ]
+    },
+    {
+      "id": "enc_128",
+      "patientId": "pat_128",
+      "patientInitials": "M.A.",
+      "encounterDate": "2024-11-05T14:30:00Z",
+      "encounterType": "medication_review",
+      "duration": 90,
+      "status": "completed",
+      "notes": "Follow-up on substance use reduction goals.",
+      "assessments": [
+        {
+          "name": "PCL-5",
+          "score": 3
+        },
+        {
+          "name": "PHQ-9",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": "enc_129",
+      "patientId": "pat_129",
+      "patientInitials": "T.N.",
+      "encounterDate": "2024-11-05T16:40:00Z",
+      "encounterType": "follow_up",
+      "duration": 25,
+      "status": "scheduled",
+      "notes": "Group session on distress tolerance skills.",
+      "assessments": [
+        {
+          "name": "PHQ-9",
+          "score": 10
+        },
+        {
+          "name": "GAD-7",
+          "score": 4
+        }
+      ]
+    },
+    {
+      "id": "enc_130",
+      "patientId": "pat_130",
+      "patientInitials": "A.A.",
+      "encounterDate": "2024-11-06T18:00:00Z",
+      "encounterType": "group_therapy",
+      "duration": 30,
+      "status": "cancelled",
+      "notes": "Patient demonstrated progress with behavioral activation."
+    },
+    {
+      "id": "enc_131",
+      "patientId": "pat_131",
+      "patientInitials": "H.N.",
+      "encounterDate": "2024-11-06T20:10:00Z",
+      "encounterType": "crisis_check_in",
+      "duration": 40,
+      "status": "in_progress",
+      "notes": "Reviewed relapse prevention strategies.",
+      "assessments": [
+        {
+          "name": "PCL-5",
+          "score": 6
+        }
+      ]
+    },
+    {
+      "id": "enc_132",
+      "patientId": "pat_132",
+      "patientInitials": "O.A.",
+      "encounterDate": "2024-11-07T14:20:00Z",
+      "encounterType": "therapy_session",
+      "duration": 45,
+      "status": "completed",
+      "notes": "Discussed family dynamics and communication patterns.",
+      "assessments": [
+        {
+          "name": "PHQ-9",
+          "score": 13
+        }
+      ]
+    },
+    {
+      "id": "enc_133",
+      "patientId": "pat_133",
+      "patientInitials": "V.N.",
+      "encounterDate": "2024-11-07T16:30:00Z",
+      "encounterType": "intake_assessment",
+      "duration": 50,
+      "status": "scheduled",
+      "notes": "Medication titration; patient tolerating well.",
+      "assessments": [
+        {
+          "name": "GAD-7",
+          "score": 2
+        },
+        {
+          "name": "PCL-5",
+          "score": 12
+        }
+      ]
+    },
+    {
+      "id": "enc_134",
+      "patientId": "pat_134",
+      "patientInitials": "C.A.",
+      "encounterDate": "2024-11-08T18:40:00Z",
+      "encounterType": "medication_review",
+      "duration": 55,
+      "status": "cancelled",
+      "notes": "Explored trauma narrative and processing.",
+      "assessments": [
+        {
+          "name": "PCL-5",
+          "score": 9
+        }
+      ]
+    },
+    {
+      "id": "enc_135",
+      "patientId": "pat_135",
+      "patientInitials": "J.N.",
+      "encounterDate": "2024-11-08T20:00:00Z",
+      "encounterType": "follow_up",
+      "duration": 60,
+      "status": "in_progress",
+      "notes": "Safety assessment completed; no acute risk.",
+      "assessments": [
+        {
+          "name": "PHQ-9",
+          "score": 16
+        }
+      ]
+    },
+    {
+      "id": "enc_136",
+      "patientId": "pat_136",
+      "patientInitials": "Q.A.",
+      "encounterDate": "2024-11-09T14:10:00Z",
+      "encounterType": "group_therapy",
+      "duration": 70,
+      "status": "completed",
+      "notes": "Worked on social anxiety exposure hierarchy.",
+      "assessments": [
+        {
+          "name": "GAD-7",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": "enc_137",
+      "patientId": "pat_137",
+      "patientInitials": "X.N.",
+      "encounterDate": "2024-11-09T16:20:00Z",
+      "encounterType": "crisis_check_in",
+      "duration": 90,
+      "status": "scheduled",
+      "notes": "Intake for eating disorder; obtained detailed history.",
+      "assessments": [
+        {
+          "name": "PCL-5",
+          "score": 12
+        },
+        {
+          "name": "PHQ-9",
+          "score": 8
+        }
+      ]
+    },
+    {
+      "id": "enc_138",
+      "patientId": "pat_138",
+      "patientInitials": "E.A.",
+      "encounterDate": "2024-11-10T18:30:00Z",
+      "encounterType": "therapy_session",
+      "duration": 25,
+      "status": "cancelled",
+      "notes": "Follow-up on substance use reduction goals.",
+      "assessments": [
+        {
+          "name": "PHQ-9",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "id": "enc_139",
+      "patientId": "pat_139",
+      "patientInitials": "L.N.",
+      "encounterDate": "2024-11-10T20:40:00Z",
+      "encounterType": "intake_assessment",
+      "duration": 30,
+      "status": "in_progress",
+      "notes": "Group session on distress tolerance skills."
+    },
+    {
+      "id": "enc_140",
+      "patientId": "pat_140",
+      "patientInitials": "S.A.",
+      "encounterDate": "2024-11-11T14:00:00Z",
+      "encounterType": "medication_review",
+      "duration": 40,
+      "status": "completed",
+      "notes": "Patient demonstrated progress with behavioral activation."
+    },
+    {
+      "id": "enc_141",
+      "patientId": "pat_141",
+      "patientInitials": "Z.N.",
+      "encounterDate": "2024-11-11T16:10:00Z",
+      "encounterType": "follow_up",
+      "duration": 45,
+      "status": "scheduled",
+      "notes": "Reviewed relapse prevention strategies.",
+      "assessments": [
+        {
+          "name": "PHQ-9",
+          "score": 4
+        },
+        {
+          "name": "GAD-7",
+          "score": 4
+        }
+      ]
+    },
+    {
+      "id": "enc_142",
+      "patientId": "pat_142",
+      "patientInitials": "G.A.",
+      "encounterDate": "2024-11-12T18:20:00Z",
+      "encounterType": "group_therapy",
+      "duration": 50,
+      "status": "cancelled",
+      "notes": "Discussed family dynamics and communication patterns.",
+      "assessments": [
+        {
+          "name": "GAD-7",
+          "score": 11
+        }
+      ]
+    },
+    {
+      "id": "enc_143",
+      "patientId": "pat_143",
+      "patientInitials": "N.N.",
+      "encounterDate": "2024-11-12T20:30:00Z",
+      "encounterType": "crisis_check_in",
+      "duration": 55,
+      "status": "in_progress",
+      "notes": "Medication titration; patient tolerating well.",
+      "assessments": [
+        {
+          "name": "PCL-5",
+          "score": 18
+        }
+      ]
+    },
+    {
+      "id": "enc_144",
+      "patientId": "pat_144",
+      "patientInitials": "U.A.",
+      "encounterDate": "2024-11-13T14:40:00Z",
+      "encounterType": "therapy_session",
+      "duration": 60,
+      "status": "completed",
+      "notes": "Explored trauma narrative and processing.",
+      "assessments": [
+        {
+          "name": "PHQ-9",
+          "score": 7
+        },
+        {
+          "name": "GAD-7",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "id": "enc_145",
+      "patientId": "pat_145",
+      "patientInitials": "B.N.",
+      "encounterDate": "2024-11-13T16:00:00Z",
+      "encounterType": "intake_assessment",
+      "duration": 70,
+      "status": "scheduled",
+      "notes": "Safety assessment completed; no acute risk.",
+      "assessments": [
+        {
+          "name": "GAD-7",
+          "score": 14
+        }
+      ]
+    },
+    {
+      "id": "enc_146",
+      "patientId": "pat_146",
+      "patientInitials": "I.A.",
+      "encounterDate": "2024-11-14T18:10:00Z",
+      "encounterType": "medication_review",
+      "duration": 90,
+      "status": "cancelled",
+      "notes": "Worked on social anxiety exposure hierarchy.",
+      "assessments": [
+        {
+          "name": "PCL-5",
+          "score": 3
+        }
+      ]
+    },
+    {
+      "id": "enc_147",
+      "patientId": "pat_147",
+      "patientInitials": "P.N.",
+      "encounterDate": "2024-11-14T20:20:00Z",
+      "encounterType": "follow_up",
+      "duration": 25,
+      "status": "in_progress",
+      "notes": "Intake for eating disorder; obtained detailed history.",
+      "assessments": [
+        {
+          "name": "PHQ-9",
+          "score": 10
+        },
+        {
+          "name": "GAD-7",
+          "score": 10
+        }
+      ]
+    },
+    {
+      "id": "enc_148",
+      "patientId": "pat_148",
+      "patientInitials": "W.A.",
+      "encounterDate": "2024-11-15T14:30:00Z",
+      "encounterType": "group_therapy",
+      "duration": 30,
+      "status": "completed",
+      "notes": "Follow-up on substance use reduction goals.",
+      "assessments": [
+        {
+          "name": "GAD-7",
+          "score": 17
+        },
+        {
+          "name": "PCL-5",
+          "score": 9
+        }
+      ]
+    },
+    {
+      "id": "enc_149",
+      "patientId": "pat_149",
+      "patientInitials": "D.N.",
+      "encounterDate": "2024-11-15T16:40:00Z",
+      "encounterType": "crisis_check_in",
+      "duration": 40,
+      "status": "scheduled",
+      "notes": "Group session on distress tolerance skills.",
+      "assessments": [
+        {
+          "name": "PCL-5",
+          "score": 6
+        }
+      ]
     }
   ]
 }
