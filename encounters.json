@@ -9,7 +9,12 @@
       "duration": 50,
       "status": "completed",
       "notes": "Patient showed improvement in anxiety management and was receptive to cognitive restructuring techniques.",
-      "assessments": [{ "name": "GAD-7", "score": 8 }]
+      "assessments": [
+        {
+          "name": "GAD-7",
+          "score": 8
+        }
+      ]
     },
     {
       "id": "enc_001",
@@ -20,7 +25,12 @@
       "duration": 60,
       "status": "completed",
       "notes": "Initial intake focusing on history of depressive symptoms and current stressors.",
-      "assessments": [{ "name": "PHQ-9", "score": 14 }]
+      "assessments": [
+        {
+          "name": "PHQ-9",
+          "score": 14
+        }
+      ]
     },
     {
       "id": "enc_002",
@@ -30,7 +40,17 @@
       "encounterType": "therapy_session",
       "duration": 50,
       "status": "completed",
-      "notes": "Reviewed coping strategies for panic episodes and introduced breathing exercises."
+      "notes": "Reviewed coping strategies for panic episodes and introduced breathing exercises.",
+      "assessments": [
+        {
+          "name": "PHQ-9",
+          "score": 14
+        },
+        {
+          "name": "PCL-5",
+          "score": 5
+        }
+      ]
     },
     {
       "id": "enc_003",
@@ -50,7 +70,17 @@
       "encounterType": "follow_up",
       "duration": 45,
       "status": "completed",
-      "notes": "Patient reported moderate improvement in mood; homework on activity scheduling reviewed."
+      "notes": "Patient reported moderate improvement in mood; homework on activity scheduling reviewed.",
+      "assessments": [
+        {
+          "name": "PCL-5",
+          "score": 41
+        },
+        {
+          "name": "PHQ-9",
+          "score": 6
+        }
+      ]
     },
     {
       "id": "enc_005",
@@ -70,7 +100,13 @@
       "encounterType": "crisis_check_in",
       "duration": 30,
       "status": "completed",
-      "notes": "Brief check-in after recent crisis; no current suicidal intent reported."
+      "notes": "Brief check-in after recent crisis; no current suicidal intent reported.",
+      "assessments": [
+        {
+          "name": "GAD-7",
+          "score": 1
+        }
+      ]
     },
     {
       "id": "enc_007",
@@ -80,7 +116,17 @@
       "encounterType": "therapy_session",
       "duration": 45,
       "status": "completed",
-      "notes": "Introduced grounding techniques for dissociative symptoms."
+      "notes": "Introduced grounding techniques for dissociative symptoms.",
+      "assessments": [
+        {
+          "name": "PCL-5",
+          "score": 42
+        },
+        {
+          "name": "GAD-7",
+          "score": 16
+        }
+      ]
     },
     {
       "id": "enc_008",
@@ -101,7 +147,12 @@
       "duration": 70,
       "status": "completed",
       "notes": "Comprehensive intake covering trauma history and current sleep difficulties.",
-      "assessments": [{ "name": "PCL-5", "score": 36 }]
+      "assessments": [
+        {
+          "name": "PCL-5",
+          "score": 36
+        }
+      ]
     },
     {
       "id": "enc_010",
@@ -111,7 +162,13 @@
       "encounterType": "medication_review",
       "duration": 25,
       "status": "completed",
-      "notes": "Reviewed adherence to mood stabilizer; patient reports improved sleep."
+      "notes": "Reviewed adherence to mood stabilizer; patient reports improved sleep.",
+      "assessments": [
+        {
+          "name": "GAD-7",
+          "score": 1
+        }
+      ]
     },
     {
       "id": "enc_011",
@@ -131,7 +188,17 @@
       "encounterType": "follow_up",
       "duration": 40,
       "status": "completed",
-      "notes": "Follow-up on anxiety management plan; patient reports reduced avoidance behaviors."
+      "notes": "Follow-up on anxiety management plan; patient reports reduced avoidance behaviors.",
+      "assessments": [
+        {
+          "name": "GAD-7",
+          "score": 8
+        },
+        {
+          "name": "PHQ-9",
+          "score": 9
+        }
+      ]
     },
     {
       "id": "enc_013",
@@ -161,7 +228,13 @@
       "encounterType": "therapy_session",
       "duration": 55,
       "status": "completed",
-      "notes": "Introduced exposure and response prevention framework; patient agreed to first homework task."
+      "notes": "Introduced exposure and response prevention framework; patient agreed to first homework task.",
+      "assessments": [
+        {
+          "name": "PCL-5",
+          "score": 66
+        }
+      ]
     },
     {
       "id": "enc_016",
@@ -171,7 +244,17 @@
       "encounterType": "medication_review",
       "duration": 30,
       "status": "completed",
-      "notes": "Reviewed tolerance of new anxiolytic; no adverse effects reported so far."
+      "notes": "Reviewed tolerance of new anxiolytic; no adverse effects reported so far.",
+      "assessments": [
+        {
+          "name": "PHQ-9",
+          "score": 17
+        },
+        {
+          "name": "GAD-7",
+          "score": 1
+        }
+      ]
     },
     {
       "id": "enc_017",
@@ -181,7 +264,13 @@
       "encounterType": "therapy_session",
       "duration": 50,
       "status": "completed",
-      "notes": "Practiced cognitive restructuring for self-critical thoughts about parenting."
+      "notes": "Practiced cognitive restructuring for self-critical thoughts about parenting.",
+      "assessments": [
+        {
+          "name": "GAD-7",
+          "score": 9
+        }
+      ]
     },
     {
       "id": "enc_018",
@@ -191,7 +280,17 @@
       "encounterType": "group_therapy",
       "duration": 90,
       "status": "completed",
-      "notes": "Group session on mindfulness skills; patient engaged in body scan exercise."
+      "notes": "Group session on mindfulness skills; patient engaged in body scan exercise.",
+      "assessments": [
+        {
+          "name": "PCL-5",
+          "score": 61
+        },
+        {
+          "name": "PHQ-9",
+          "score": 12
+        }
+      ]
     },
     {
       "id": "enc_019",
@@ -201,7 +300,13 @@
       "encounterType": "follow_up",
       "duration": 45,
       "status": "completed",
-      "notes": "Reviewed safety plan; no recent self-harm behaviors reported."
+      "notes": "Reviewed safety plan; no recent self-harm behaviors reported.",
+      "assessments": [
+        {
+          "name": "GAD-7",
+          "score": 21
+        }
+      ]
     },
     {
       "id": "enc_020",
@@ -211,7 +316,17 @@
       "encounterType": "therapy_session",
       "duration": 50,
       "status": "completed",
-      "notes": "Explored grief reactions related to recent loss and identified support network."
+      "notes": "Explored grief reactions related to recent loss and identified support network.",
+      "assessments": [
+        {
+          "name": "GAD-7",
+          "score": 12
+        },
+        {
+          "name": "PCL-5",
+          "score": 62
+        }
+      ]
     },
     {
       "id": "enc_021",
@@ -221,7 +336,13 @@
       "encounterType": "intake_assessment",
       "duration": 60,
       "status": "completed",
-      "notes": "Assessment focused on long-standing social anxiety and avoidance patterns."
+      "notes": "Assessment focused on long-standing social anxiety and avoidance patterns.",
+      "assessments": [
+        {
+          "name": "PCL-5",
+          "score": 80
+        }
+      ]
     },
     {
       "id": "enc_022",
@@ -231,7 +352,13 @@
       "encounterType": "therapy_session",
       "duration": 45,
       "status": "completed",
-      "notes": "Role-played social situations to build confidence in initiating conversations."
+      "notes": "Role-played social situations to build confidence in initiating conversations.",
+      "assessments": [
+        {
+          "name": "PCL-5",
+          "score": 59
+        }
+      ]
     },
     {
       "id": "enc_023",
@@ -241,7 +368,17 @@
       "encounterType": "medication_review",
       "duration": 20,
       "status": "completed",
-      "notes": "Evaluated response to stimulant medication; patient reports improved focus at work."
+      "notes": "Evaluated response to stimulant medication; patient reports improved focus at work.",
+      "assessments": [
+        {
+          "name": "PCL-5",
+          "score": 18
+        },
+        {
+          "name": "PHQ-9",
+          "score": 0
+        }
+      ]
     },
     {
       "id": "enc_024",
@@ -291,7 +428,13 @@
       "encounterType": "therapy_session",
       "duration": 45,
       "status": "completed",
-      "notes": "Worked on identifying early warning signs of mood shifts."
+      "notes": "Worked on identifying early warning signs of mood shifts.",
+      "assessments": [
+        {
+          "name": "PHQ-9",
+          "score": 24
+        }
+      ]
     },
     {
       "id": "enc_029",
@@ -301,7 +444,17 @@
       "encounterType": "group_therapy",
       "duration": 90,
       "status": "completed",
-      "notes": "Group focused on distress tolerance skills; patient participated in discussion."
+      "notes": "Group focused on distress tolerance skills; patient participated in discussion.",
+      "assessments": [
+        {
+          "name": "PHQ-9",
+          "score": 20
+        },
+        {
+          "name": "PCL-5",
+          "score": 54
+        }
+      ]
     },
     {
       "id": "enc_030",
@@ -331,7 +484,13 @@
       "encounterType": "therapy_session",
       "duration": 55,
       "status": "completed",
-      "notes": "Discussed values clarification and set long-term goals aligned with those values."
+      "notes": "Discussed values clarification and set long-term goals aligned with those values.",
+      "assessments": [
+        {
+          "name": "GAD-7",
+          "score": 20
+        }
+      ]
     },
     {
       "id": "enc_033",
@@ -351,7 +510,13 @@
       "encounterType": "therapy_session",
       "duration": 45,
       "status": "completed",
-      "notes": "Introduced acceptance-based strategies for coping with persistent pain."
+      "notes": "Introduced acceptance-based strategies for coping with persistent pain.",
+      "assessments": [
+        {
+          "name": "GAD-7",
+          "score": 7
+        }
+      ]
     },
     {
       "id": "enc_035",
@@ -371,7 +536,13 @@
       "encounterType": "therapy_session",
       "duration": 50,
       "status": "completed",
-      "notes": "Worked on identifying cognitive distortions related to body image."
+      "notes": "Worked on identifying cognitive distortions related to body image.",
+      "assessments": [
+        {
+          "name": "PCL-5",
+          "score": 79
+        }
+      ]
     },
     {
       "id": "enc_037",
@@ -381,7 +552,13 @@
       "encounterType": "follow_up",
       "duration": 40,
       "status": "completed",
-      "notes": "Check-in regarding adherence to meal plan; patient reports occasional restriction."
+      "notes": "Check-in regarding adherence to meal plan; patient reports occasional restriction.",
+      "assessments": [
+        {
+          "name": "GAD-7",
+          "score": 8
+        }
+      ]
     },
     {
       "id": "enc_038",
@@ -401,7 +578,17 @@
       "encounterType": "group_therapy",
       "duration": 90,
       "status": "completed",
-      "notes": "Group session on interpersonal effectiveness; patient practiced assertive communication."
+      "notes": "Group session on interpersonal effectiveness; patient practiced assertive communication.",
+      "assessments": [
+        {
+          "name": "GAD-7",
+          "score": 18
+        },
+        {
+          "name": "PCL-5",
+          "score": 54
+        }
+      ]
     },
     {
       "id": "enc_040",
@@ -421,7 +608,17 @@
       "encounterType": "intake_assessment",
       "duration": 65,
       "status": "completed",
-      "notes": "Initial assessment focused on compulsive gambling behavior and financial impact."
+      "notes": "Initial assessment focused on compulsive gambling behavior and financial impact.",
+      "assessments": [
+        {
+          "name": "PCL-5",
+          "score": 76
+        },
+        {
+          "name": "GAD-7",
+          "score": 3
+        }
+      ]
     },
     {
       "id": "enc_042",
@@ -431,7 +628,13 @@
       "encounterType": "therapy_session",
       "duration": 45,
       "status": "completed",
-      "notes": "Developed a behavior plan to limit access to gambling triggers."
+      "notes": "Developed a behavior plan to limit access to gambling triggers.",
+      "assessments": [
+        {
+          "name": "PHQ-9",
+          "score": 17
+        }
+      ]
     },
     {
       "id": "enc_043",
@@ -441,7 +644,13 @@
       "encounterType": "follow_up",
       "duration": 40,
       "status": "completed",
-      "notes": "Patient reports two weeks abstinent from gambling; reinforced progress."
+      "notes": "Patient reports two weeks abstinent from gambling; reinforced progress.",
+      "assessments": [
+        {
+          "name": "GAD-7",
+          "score": 9
+        }
+      ]
     },
     {
       "id": "enc_044",
@@ -461,7 +670,13 @@
       "encounterType": "therapy_session",
       "duration": 50,
       "status": "completed",
-      "notes": "Worked on identifying values around parenting and aligning behaviors with those values."
+      "notes": "Worked on identifying values around parenting and aligning behaviors with those values.",
+      "assessments": [
+        {
+          "name": "PCL-5",
+          "score": 76
+        }
+      ]
     },
     {
       "id": "enc_046",
@@ -471,7 +686,17 @@
       "encounterType": "medication_review",
       "duration": 30,
       "status": "completed",
-      "notes": "Assessed side effects of new antipsychotic; mild weight gain discussed."
+      "notes": "Assessed side effects of new antipsychotic; mild weight gain discussed.",
+      "assessments": [
+        {
+          "name": "PCL-5",
+          "score": 77
+        },
+        {
+          "name": "PHQ-9",
+          "score": 16
+        }
+      ]
     },
     {
       "id": "enc_047",
@@ -481,7 +706,17 @@
       "encounterType": "therapy_session",
       "duration": 45,
       "status": "completed",
-      "notes": "Introduced reality-testing exercises for paranoid thoughts."
+      "notes": "Introduced reality-testing exercises for paranoid thoughts.",
+      "assessments": [
+        {
+          "name": "PCL-5",
+          "score": 23
+        },
+        {
+          "name": "GAD-7",
+          "score": 15
+        }
+      ]
     },
     {
       "id": "enc_048",
@@ -491,7 +726,13 @@
       "encounterType": "follow_up",
       "duration": 35,
       "status": "completed",
-      "notes": "Patient reports fewer distressing voices; coping strategies reviewed."
+      "notes": "Patient reports fewer distressing voices; coping strategies reviewed.",
+      "assessments": [
+        {
+          "name": "GAD-7",
+          "score": 15
+        }
+      ]
     },
     {
       "id": "enc_049",
@@ -501,7 +742,17 @@
       "encounterType": "crisis_check_in",
       "duration": 30,
       "status": "completed",
-      "notes": "Urgent visit after increase in suicidal ideation; safety plan updated."
+      "notes": "Urgent visit after increase in suicidal ideation; safety plan updated.",
+      "assessments": [
+        {
+          "name": "PCL-5",
+          "score": 23
+        },
+        {
+          "name": "GAD-7",
+          "score": 0
+        }
+      ]
     }
   ]
 }
