@@ -71,3 +71,23 @@ export async function mockGetEncounters(
   }
 }
 
+/**
+ * Mock implementation of GET /api/encounters/:id
+ * Returns a single encounter by id. Adds ~500ms artificial delay.
+ * Throws if the encounter is not found.
+ */
+export async function mockGetEncounterById(id: string): Promise<Encounter> {
+  await new Promise((resolve) => setTimeout(resolve, 500))
+
+  if (Math.random() < 1 / 3) {
+    throw new Error("Failed to load encounter. Please try again.")
+  }
+
+  const encounter = allEncounters.find((e) => e.id === id)
+  if (!encounter) {
+    throw new Error("Encounter not found.")
+  }
+
+  return encounter
+}
+
