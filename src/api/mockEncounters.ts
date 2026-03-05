@@ -1,41 +1,41 @@
-import encountersJson from '../../encounters.json'
+import encountersJson from "../../encounters.json";
 
 export type EncounterAssessment = {
-  name: string
-  score: number
-}
+  name: string;
+  score: number;
+};
 
 export type Encounter = {
-  id: string
-  patientId: string
-  patientInitials: string
-  encounterDate: string
+  id: string;
+  patientId: string;
+  patientInitials: string;
+  encounterDate: string;
   encounterType:
-    | 'therapy_session'
-    | 'intake_assessment'
-    | 'medication_review'
-    | 'follow_up'
-    | 'group_therapy'
-    | 'crisis_check_in'
-  duration: number
-  status: 'completed' | 'scheduled' | 'cancelled' | 'in_progress'
-  notes: string
-  assessments?: EncounterAssessment[]
-}
+    | "therapy_session"
+    | "intake_assessment"
+    | "medication_review"
+    | "follow_up"
+    | "group_therapy"
+    | "crisis_check_in";
+  duration: number;
+  status: "completed" | "scheduled" | "cancelled" | "in_progress";
+  notes: string;
+  assessments?: EncounterAssessment[];
+};
 
 export type EncountersResponse = {
-  encounters: Encounter[]
+  encounters: Encounter[];
   pagination: {
-    page: number
-    pageSize: number
-    total: number
-    hasMore: boolean
-  }
-}
+    page: number;
+    pageSize: number;
+    total: number;
+    hasMore: boolean;
+  };
+};
 
 const allEncounters: Encounter[] =
   (encountersJson as { encounters?: Encounter[] }).encounters ??
-  (encountersJson as unknown as Encounter[])
+  (encountersJson as unknown as Encounter[]);
 
 /**
  * Mock implementation of GET /api/encounters
@@ -49,16 +49,16 @@ export async function mockGetEncounters(
   pageSize = 20
 ): Promise<EncountersResponse> {
   // Artificial network latency
-  await new Promise((resolve) => setTimeout(resolve, 500))
+  await new Promise((resolve) => setTimeout(resolve, 500));
 
   if (Math.random() < 1 / 3) {
-    throw new Error("Failed to load encounters. Please try again.")
+    throw new Error("Failed to load encounters. Please try again.");
   }
 
-  const total = allEncounters.length
-  const start = (page - 1) * pageSize
-  const end = start + pageSize
-  const encounters = allEncounters.slice(start, end)
+  const total = allEncounters.length;
+  const start = (page - 1) * pageSize;
+  const end = start + pageSize;
+  const encounters = allEncounters.slice(start, end);
 
   return {
     encounters,
@@ -68,7 +68,7 @@ export async function mockGetEncounters(
       total,
       hasMore: end < total,
     },
-  }
+  };
 }
 
 /**
@@ -77,17 +77,16 @@ export async function mockGetEncounters(
  * Throws if the encounter is not found.
  */
 export async function mockGetEncounterById(id: string): Promise<Encounter> {
-  await new Promise((resolve) => setTimeout(resolve, 500))
+  await new Promise((resolve) => setTimeout(resolve, 500));
 
   if (Math.random() < 1 / 3) {
-    throw new Error("Failed to load encounter. Please try again.")
+    throw new Error("Failed to load encounter. Please try again.");
   }
 
-  const encounter = allEncounters.find((e) => e.id === id)
+  const encounter = allEncounters.find((e) => e.id === id);
   if (!encounter) {
-    throw new Error("Encounter not found.")
+    throw new Error("Encounter not found.");
   }
 
-  return encounter
+  return encounter;
 }
-
