@@ -2,6 +2,7 @@ import { useState } from "react";
 import useSWRInfinite from "swr/infinite";
 import Box from "@mui/material/Box";
 import Button from "@mui/material/Button";
+import Chip from "@mui/material/Chip";
 import CircularProgress from "@mui/material/CircularProgress";
 import Paper from "@mui/material/Paper";
 import Table from "@mui/material/Table";
@@ -14,11 +15,11 @@ import Typography from "@mui/material/Typography";
 import { EncounterDetailModal } from "./components/EncounterDetailModal";
 import "./App.css";
 import type { EncountersResponse } from "./api/mockEncounters";
+import {
+  formatEncounterType,
+  statusChipColor,
+} from "./utils/encounterUtils";
 import { fetchPage, getKey, swrOptions } from "./utils/encountersSwr";
-
-function formatEncounterType(type: string): string {
-  return type.replace(/_/g, " ");
-}
 
 function App() {
   const [selectedEncounterId, setSelectedEncounterId] = useState<string>("");
@@ -131,7 +132,13 @@ function App() {
                 <TableCell>
                   {formatEncounterType(encounter.encounterType)}
                 </TableCell>
-                <TableCell>{formatEncounterType(encounter.status)}</TableCell>
+                <TableCell>
+                  <Chip
+                    label={formatEncounterType(encounter.status)}
+                    size="small"
+                    color={statusChipColor(encounter.status)}
+                  />
+                </TableCell>
               </TableRow>
             ))}
           </TableBody>

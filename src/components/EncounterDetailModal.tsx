@@ -13,27 +13,10 @@ import Stack from "@mui/material/Stack";
 import Typography from "@mui/material/Typography";
 import type { Encounter } from "../api/mockEncounters";
 import { mockGetEncounterById } from "../api/mockEncounters";
-
-function formatEncounterType(type: string): string {
-  return type.replace(/_/g, " ");
-}
-
-function statusChipColor(
-  status: Encounter["status"]
-): "success" | "default" | "error" | "warning" | "info" {
-  switch (status) {
-    case "completed":
-      return "success";
-    case "scheduled":
-      return "info";
-    case "cancelled":
-      return "error";
-    case "in_progress":
-      return "warning";
-    default:
-      return "default";
-  }
-}
+import {
+  formatEncounterType,
+  statusChipColor,
+} from "../utils/encounterUtils";
 
 const fetchEncounterById = (key: string): Promise<Encounter> => {
   const id = key.replace(/^\/api\/encounters\//, "");
