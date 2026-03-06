@@ -1,28 +1,33 @@
-import { useState } from "react";
+import { useRef, useState } from "react";
+import { useVirtualizer } from "@tanstack/react-virtual";
 import useSWRInfinite from "swr/infinite";
 import Box from "@mui/material/Box";
 import Button from "@mui/material/Button";
 import Chip from "@mui/material/Chip";
 import CircularProgress from "@mui/material/CircularProgress";
 import Paper from "@mui/material/Paper";
-import Table from "@mui/material/Table";
-import TableBody from "@mui/material/TableBody";
-import TableCell from "@mui/material/TableCell";
-import TableContainer from "@mui/material/TableContainer";
-import TableHead from "@mui/material/TableHead";
-import TableRow from "@mui/material/TableRow";
 import Typography from "@mui/material/Typography";
 import { EncounterDetailModal } from "./components/EncounterDetailModal";
 import "./App.css";
 import type { EncountersResponse } from "./api/mockEncounters";
-import {
-  formatEncounterType,
-  statusChipColor,
-} from "./utils/encounterUtils";
+import { formatEncounterType, statusChipColor } from "./utils/encounterUtils";
 import { fetchPage, getKey, swrOptions } from "./utils/encountersSwr";
+
+const ROW_HEIGHT = 52;
+const COLUMNS_GRID =
+  "60px minmax(100px, 1fr) minmax(160px, 1fr) minmax(120px, 1fr) minmax(120px, 1fr)";
+const cellSx = {
+  py: 1.25,
+  px: 2,
+  borderBottom: 1,
+  borderColor: "divider",
+  display: "flex",
+  alignItems: "center",
+};
 
 function App() {
   const [selectedEncounterId, setSelectedEncounterId] = useState<string>("");
+  const tableContainerRef = useRef<HTMLDivElement>(null);
 
   const { data, error, setSize, size, isValidating, mutate } =
     useSWRInfinite<EncountersResponse>(getKey, fetchPage, swrOptions);
@@ -38,8 +43,7 @@ function App() {
   const handleRetry = () => {
     if (data && data.length > 0) {
       mutate(data, {
-        revalidate: (_pageData, key) =>
-          key === `/api/encounters?page=${size}`,
+        revalidate: (_pageData, key) => key === `/api/encounters?page=${size}`,
       });
     } else {
       mutate();
@@ -47,6 +51,14 @@ function App() {
   };
 
   const handleRowClick = (id: string) => setSelectedEncounterId(id);
+
+  // eslint-disable-next-line react-hooks/incompatible-library -- TanStack Virtual returns non-memoizable functions; safe for our usage
+  const rowVirtualizer = useVirtualizer({
+    count: encounters.length,
+    getScrollElement: () => tableContainerRef.current,
+    estimateSize: () => ROW_HEIGHT,
+    overscan: 5,
+  });
 
   const isInitialError = error && encounters.length === 0;
 
@@ -105,45 +117,91 @@ function App() {
       <Typography variant="h5" component="h1" sx={{ mb: 2 }}>
         Patient Encounters
       </Typography>
-      <TableContainer component={Paper} sx={{ mb: 2 }}>
-        <Table size="small" aria-label="Patient encounters">
-          <TableHead>
-            <TableRow>
-              <TableCell sx={{ fontWeight: 600 }}>#</TableCell>
-              <TableCell sx={{ fontWeight: 600 }}>Patient</TableCell>
-              <TableCell sx={{ fontWeight: 600 }}>Date</TableCell>
-              <TableCell sx={{ fontWeight: 600 }}>Type</TableCell>
-              <TableCell sx={{ fontWeight: 600 }}>Status</TableCell>
-            </TableRow>
-          </TableHead>
-          <TableBody>
-            {encounters.map((encounter, index) => (
-              <TableRow
-                key={encounter.id}
-                hover
-                onClick={() => handleRowClick(encounter.id)}
-                sx={{ cursor: "pointer" }}
-              >
-                <TableCell>{index + 1}</TableCell>
-                <TableCell>{encounter.patientInitials}</TableCell>
-                <TableCell>
-                  {new Date(encounter.encounterDate).toLocaleString()}
-                </TableCell>
-                <TableCell>
-                  {formatEncounterType(encounter.encounterType)}
-                </TableCell>
-                <TableCell>
-                  <Chip
-                    label={formatEncounterType(encounter.status)}
-                    size="small"
-                    color={statusChipColor(encounter.status)}
-                  />
-                </TableCell>
-              </TableRow>
-            ))}
-          </TableBody>
-        </Table>
-      </TableContainer>
+      <Paper sx={{ mb: 2, overflow: "hidden" }}>
+        <Box
+          ref={tableContainerRef}
+          sx={{
+            height: 400,
+            overflow: "auto",
+            display: "grid",
+            gridTemplateColumns: COLUMNS_GRID,
+          }}
+          role="table"
+          aria-label="Patient encounters"
+        >
+          <Box
+            sx={{
+              display: "contents",
+              "& > *": {
+                ...cellSx,
+                position: "sticky",
+                top: 0,
+                zIndex: 1,
+                bgcolor: "background.paper",
+                fontWeight: 600,
+              },
+            }}
+          >
+            <Box>#</Box>
+            <Box>Patient</Box>
+            <Box>Date</Box>
+            <Box>Type</Box>
+            <Box>Status</Box>
+          </Box>
+          <Box
+            sx={{
+              gridColumn: "1 / -1",
+              position: "relative",
+              height: `${rowVirtualizer.getTotalSize()}px`,
+            }}
+          >
+            {(rowVirtualizer.getVirtualItems().length > 0
+              ? rowVirtualizer.getVirtualItems()
+              : encounters.map((_, i) => ({
+                  key: i,
+                  index: i,
+                  start: i * ROW_HEIGHT,
+                  size: ROW_HEIGHT,
+                }))
+            ).map((virtualRow) => {
+              const encounter = encounters[virtualRow.index];
+              return (
+                <Box
+                  key={encounter.id}
+                  onClick={() => handleRowClick(encounter.id)}
+                  sx={{
+                    position: "absolute",
+                    top: 0,
+                    left: 0,
+                    right: 0,
+                    transform: `translateY(${virtualRow.start}px)`,
+                    height: ROW_HEIGHT,
+                    display: "grid",
+                    gridTemplateColumns: COLUMNS_GRID,
+                    cursor: "pointer",
+                    "&:hover": { bgcolor: "action.hover" },
+                    "& > *": cellSx,
+                  }}
+                >
+                  <Box>{virtualRow.index + 1}</Box>
+                  <Box>{encounter.patientInitials}</Box>
+                  <Box>
+                    {new Date(encounter.encounterDate).toLocaleString()}
+                  </Box>
+                  <Box>{formatEncounterType(encounter.encounterType)}</Box>
+                  <Box>
+                    <Chip
+                      label={formatEncounterType(encounter.status)}
+                      size="small"
+                      color={statusChipColor(encounter.status)}
+                    />
+                  </Box>
+                </Box>
+              );
+            })}
+          </Box>
+        </Box>
+      </Paper>
       <Box sx={{ pt: 2 }}>
         {error ? (
           <>
