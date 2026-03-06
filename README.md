@@ -27,6 +27,16 @@ A **Patient Encounter List** app with mock API integration. View a list of patie
   - React Testing Library for component tests
   - Future: E2E browser testing (Cypress/Playwright) when wired to real API
 
+## PHI Handling
+
+This app displays Protected Health Information (PHI). The approach:
+
+- **PHI fields** – `patientId`, `patientInitials`, `notes`, and `assessments` (scores) are treated as PHI
+- **Data minimization** – Mock data uses patient initials instead of full names; no SSN, DOB, or address in the model
+- **Logging** – All logging of encounter data must use `safeLogger.logEncounter()`, which redacts `patientId`, `patientInitials`, and `notes` before output. Never log raw encounter objects
+- **In-memory only** – No persistence to localStorage or sessionStorage; SWR cache is cleared on navigation
+- **Production considerations** – Real deployments should: HTTPS only, role-based access control, audit logging, and compliance with HIPAA (or equivalent) if applicable
+
 ## Build & Run
 
 ```bash
