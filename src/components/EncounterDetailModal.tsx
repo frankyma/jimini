@@ -133,6 +133,7 @@ export function EncounterDetailModal({
                           sx={{ mt: 0.5 }}
                         />
                       }
+                      slotProps={{ secondary: { component: "div" } }}
                     />
                   </ListItem>
                   <ListItem sx={{ py: 0 }}>
@@ -160,6 +161,7 @@ export function EncounterDetailModal({
                           sx={{ mt: 0.5 }}
                         />
                       }
+                      slotProps={{ secondary: { component: "div" } }}
                     />
                   </ListItem>
                 </List>
